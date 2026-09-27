@@ -1,0 +1,23 @@
+<section class="brand-story section-spacing">
+  <div class="container story-layout">
+    <div class="story-copy">
+      <p class="eyebrow">Our Story</p>
+      <h2>{{ section.settings.heading }}</h2>
+      <p>{{ section.settings.text }}</p>
+      <a href="/pages/about" class="button-secondary">Learn More</a>
+    </div>
+    <div class="story-visual">
+      <div class="story-card"></div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Brand Story",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Built for curious living" },
+    { "type": "textarea", "id": "text", "label": "Text", "default": "The Eccentric Nomad brings together product design, lifestyle storytelling, and practical travel-ready essentials for modern life." }
+  ]
+}
+{% endschema %}

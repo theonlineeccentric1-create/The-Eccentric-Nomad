@@ -1,0 +1,20 @@
+[
+  {
+    "name": "theme_info",
+    "label": "Theme Settings",
+    "settings": [
+      {
+        "type": "text",
+        "id": "brand_name",
+        "label": "Brand Name",
+        "default": "The Eccentric Nomad"
+      },
+      {
+        "type": "color",
+        "id": "accent_color",
+        "label": "Accent Color",
+        "default": "#b08968"
+      }
+    ]
+  }
+]

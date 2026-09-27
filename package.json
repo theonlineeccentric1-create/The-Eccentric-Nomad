@@ -1,0 +1,11 @@
+{
+  "name": "the-eccentric-nomad-storefront",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "shopify theme dev",
+    "pull": "shopify theme pull",
+    "push": "shopify theme push",
+    "deploy": "shopify theme deploy"
+  }
+}

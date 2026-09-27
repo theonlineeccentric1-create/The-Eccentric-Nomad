@@ -1,0 +1,35 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="{{ routes.root_url }}" class="brand-name">{{ shop.name }}</a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      {% if linklists[section.settings.menu].links != blank %}
+        {% for link in linklists[section.settings.menu].links %}
+          <a href="{{ link.url }}">{{ link.title }}</a>
+        {% endfor %}
+      {% else %}
+        <a href="/collections/all">Shop</a>
+        <a href="/pages/about">About</a>
+        <a href="/blogs/news">Journal</a>
+      {% endif %}
+    </nav>
+
+    <div class="header-actions">
+      <a href="{{ routes.search_url }}" aria-label="Search">{% render 'icon-search' %}</a>
+      <a href="{{ routes.cart_url }}" aria-label="Cart">{% render 'icon-cart' %}</a>
+    </div>
+  </div>
+</header>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": [
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Menu"
+    }
+  ]
+}
+{% endschema %}

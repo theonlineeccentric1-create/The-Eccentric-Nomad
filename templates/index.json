@@ -1,0 +1,79 @@
+{
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "settings": {
+        "text": "Free shipping on all orders over $150"
+      }
+    },
+    "header": {
+      "type": "header",
+      "settings": {
+        "menu": "main-menu"
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "settings": {
+        "menu": "footer"
+      }
+    },
+    "hero": {
+      "type": "hero-banner",
+      "settings": {
+        "heading": "Travel light. Live richly.",
+        "subheading": "Curated essentials for the modern explorer.",
+        "button_label": "Shop New Arrivals",
+        "button_link": "/collections/all",
+        "image": "shopify://shop_images/luxury-hero.jpg"
+      }
+    },
+    "clock": {
+      "type": "digital-clock",
+      "settings": {
+        "title": "Global Time"
+      }
+    },
+    "categories": {
+      "type": "featured-categories",
+      "settings": {
+        "heading": "Shop by Mood"
+      }
+    },
+    "featured-products": {
+      "type": "featured-products",
+      "settings": {
+        "heading": "Featured Picks",
+        "collection": "frontpage"
+      }
+    },
+    "brand-story": {
+      "type": "brand-story",
+      "settings": {
+        "heading": "Built for curious living",
+        "text": "The Eccentric Nomad brings together product design, lifestyle storytelling, and practical travel-ready essentials for modern life."
+      }
+    },
+    "testimonials": {
+      "type": "testimonials",
+      "settings": {
+        "heading": "Customer Notes"
+      }
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "heading": "Stay in the loop"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "clock",
+    "categories",
+    "featured-products",
+    "brand-story",
+    "testimonials",
+    "newsletter"
+  ]
+}

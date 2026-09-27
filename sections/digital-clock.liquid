@@ -1,0 +1,34 @@
+<section class="digital-clock-section">
+  <div class="container">
+    <div class="section-header">
+      <p class="eyebrow">World Check</p>
+      <h2>{{ section.settings.title }}</h2>
+    </div>
+
+    <div class="clock-grid">
+      <div class="clock-card" data-timezone="America/New_York">
+        <span class="city">New York</span>
+        <span class="digital-time">--:--:--</span>
+      </div>
+      <div class="clock-card" data-timezone="Europe/London">
+        <span class="city">London</span>
+        <span class="digital-time">--:--:--</span>
+      </div>
+      <div class="clock-card" data-timezone="Asia/Dubai">
+        <span class="city">Dubai</span>
+        <span class="digital-time">--:--:--</span>
+      </div>
+      <div class="clock-card" data-timezone="Asia/Tokyo">
+        <span class="city">Tokyo</span>
+        <span class="digital-time">--:--:--</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Digital Clock",
+  "settings": [{ "type": "text", "id": "title", "label": "Title", "default": "Global Time" }]
+}
+{% endschema %}

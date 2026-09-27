@@ -1,0 +1,30 @@
+<section class="testimonials section-spacing">
+  <div class="container">
+    <div class="section-header">
+      <p class="eyebrow">Loved by Wanderers</p>
+      <h2>{{ section.settings.heading }}</h2>
+    </div>
+
+    <div class="testimonial-grid">
+      <blockquote>
+        “Beautiful quality and thoughtful design. It feels like it was made for my lifestyle.”
+        <footer>— Amelia M.</footer>
+      </blockquote>
+      <blockquote>
+        “The details are extraordinary. It looks premium and feels even better in person.”
+        <footer>— Lucas T.</footer>
+      </blockquote>
+      <blockquote>
+        “Everything I wanted from a modern travel brand — useful, elegant, and intentional.”
+        <footer>— Sofia R.</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Testimonials",
+  "settings": [{ "type": "text", "id": "heading", "label": "Heading", "default": "Customer Notes" }]
+}
+{% endschema %}

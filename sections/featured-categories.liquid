@@ -1,0 +1,39 @@
+<section class="featured-categories section-spacing">
+  <div class="container">
+    <div class="section-header">
+      <p class="eyebrow">Curated Collections</p>
+      <h2>{{ section.settings.heading }}</h2>
+    </div>
+
+    <div class="category-grid">
+      <article class="category-card">
+        <div class="category-image image-one"></div>
+        <div class="category-copy">
+          <h3>Travel Essentials</h3>
+          <a href="/collections/all">Explore</a>
+        </div>
+      </article>
+      <article class="category-card">
+        <div class="category-image image-two"></div>
+        <div class="category-copy">
+          <h3>Quiet Luxury</h3>
+          <a href="/collections/all">Explore</a>
+        </div>
+      </article>
+      <article class="category-card">
+        <div class="category-image image-three"></div>
+        <div class="category-copy">
+          <h3>Daily Rituals</h3>
+          <a href="/collections/all">Explore</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Featured Categories",
+  "settings": [{ "type": "text", "id": "heading", "label": "Heading", "default": "Shop by Mood" }]
+}
+{% endschema %}

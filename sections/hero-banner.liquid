@@ -1,0 +1,24 @@
+<section class="hero-banner">
+  <div class="hero-image" style="background-image: url('{{ section.settings.image | image_url: width: 1600 }}');"></div>
+  <div class="hero-content container">
+    <div class="hero-copy">
+      <p class="eyebrow">New Collection</p>
+      <h1>{{ section.settings.heading }}</h1>
+      <p>{{ section.settings.subheading }}</p>
+      <a class="button-primary" href="{{ section.settings.button_link }}">{{ section.settings.button_label }}</a>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero Banner",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Travel light. Live richly." },
+    { "type": "textarea", "id": "subheading", "label": "Subheading", "default": "Curated essentials for the modern explorer." },
+    { "type": "text", "id": "button_label", "label": "Button Label", "default": "Shop New Arrivals" },
+    { "type": "url", "id": "button_link", "label": "Button Link" },
+    { "type": "image_picker", "id": "image", "label": "Background Image" }
+  ]
+}
+{% endschema %}
