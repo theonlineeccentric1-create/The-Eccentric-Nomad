@@ -1,150 +1,57 @@
-# Meridian Files - Homepage Wireframe
+# Meridian Files Homepage Wireframe
 
-## Page Structure Overview
+The homepage is organized as a narrative storefront: introduce the world, establish Aster and Seria, invite the reader into Chapter One, then connect the story to the verified `carry-the-unknown` collection.
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│                     HEADER / NAVIGATION                      │
-├─────────────────────────────────────────────────────────────┤
-│                                                               │
-│                    HERO SECTION (Full Width)                 │
-│                   Image 6: Aster & Seria Portal              │
-│                  Dark overlay + left-aligned text            │
-│                                                               │
-├─────────────────────────────────────────────────────────────┤
-│                                                               │
-│                  STORY INTRO STRIP (Text Block)              │
-│              "Every route is a choice" — Narrative           │
-│                                                               │
-├─────────────────────────────────────────────────────────────┤
-│                                                               │
-│         CHARACTER DUO FEATURE (2-Column Split)               │
-│   [Seria Profile | Image 7]    [Aster Profile | Image 8]    │
-│                                                               │
-├─────────────────────────────────────────────────────────────┤
-│                                                               │
-│      CHAPTER CARDS (3-Column Grid over Image 9 bg)           │
-│   [Ch 01]        [Ch 02]         [Ch 03]                     │
-│                                                               │
-├─────────────────────────────────────────────────────────────┤
-│                                                               │
-│         COLLECTION TIE-IN (Text + CTA Block)                 │
-│              "Carry the Unknown" Collection                  │
-│                                                               │
-├─────────────────────────────────────────────────────────────┤
-│                                                               │
-│         ARCHIVE / LORE PANEL (Dark Background)               │
-│          "Field Notes from the Meridian" Link Panel          │
-│                                                               │
-├─────────────────────────────────────────────────────────────┤
-│                                                               │
-│          FINAL CTA BANNER (Full Width Image Bg)              │
-│            "The route is already moving" — Action            │
-│                                                               │
-├─────────────────────────────────────────────────────────────┤
-│                      FOOTER / LINKS                          │
-└─────────────────────────────────────────────────────────────┘
-```
+## Experience flow
 
-## Section Breakdown
+1. **Hero — The Meridian Files**
+   - Full-bleed artwork with a dark text-safe panel.
+   - Headline: “A map that moves. A door that remembers.”
+   - Primary CTA: Enter the Meridian Files.
+   - Secondary CTA: Explore Carry the Unknown.
 
-### 1. Hero Section
-- **Height**: 80vh (viewport height)
-- **Image**: Image 6 (Aster & Seria at portal)
-- **Text alignment**: Lower-left overlay
-- **Background**: Dark vignette gradient
-- **Text color**: White / gold accent
-- **CTAs**: 2 buttons (primary + secondary)
+2. **Story introduction — Every route is a choice**
+   - Centered editorial copy.
+   - Establishes the story-world before any commerce message.
 
-### 2. Story Intro Strip
-- **Height**: Auto (content-driven)
-- **Background**: Dark (#0c1118)
-- **Text**: Center-aligned, max-width 800px
-- **Eyebrow**: "Story-world / Meridian Files"
-- **Headline**: "Every route is a choice"
-- **Body copy**: 2–3 sentences
-- **Supporting text**: Optional lore snippet
+3. **Character duo — Two travelers. Two truths.**
+   - Seria Quill: navigator, cartographer, keeper of unofficial routes.
+   - Aster Veyl: breach warden, guardian of the line between memory and passage.
 
-### 3. Character Duo Feature
-- **Layout**: 2-column grid (50/50 split)
-- **Left column**: Seria Quill + Image 7
-- **Right column**: Aster Veyl + Image 8
-- **Each column**:
-  - Image (350px height)
-  - Label / Title
-  - Short bio (2–3 sentences)
-  - "Meet [Character]" CTA
+4. **Chapter archive**
+   - Chapter 01 is active; Chapters 02–03 can remain teaser cards until published.
+   - Each card has a title, one-sentence synopsis, and keyboard-accessible link.
 
-### 4. Chapter Cards
-- **Layout**: 3-column grid
-- **Background**: Image 9 (archive mood) as section bg
-- **Cards**: Dark semi-transparent overlay
-- **Each card**:
-  - Chapter number & title
-  - Short summary (1–2 sentences)
-  - "Read" CTA button
+5. **Carry the Unknown**
+   - One calm commerce transition using the collection link.
+   - Product claims remain on the collection/product pages and are not invented in the story copy.
 
-### 5. Collection Tie-In
-- **Layout**: Single column, centered
-- **Background**: Dark with subtle texture
-- **Title**: "Carry the Unknown"
-- **Subtitle**: Travel objects for the road between maps and memory
-- **Copy**: 2–3 sentences connecting story to products
-- **CTA**: "Shop the Collection" button
+6. **Field Notes / Archive**
+   - Lore, journal fragments, and future chapters.
 
-### 6. Archive / Lore Panel
-- **Layout**: 2-column (image left, text right) OR full-width text
-- **Background**: Dark stone/archive texture
-- **Title**: "Field Notes from the Meridian"
-- **Copy**: Brief description of archive content
-- **CTAs**: "Browse the Archive" + "View the Journal"
+7. **Final CTA**
+   - Return the reader to the story or the collection.
 
-### 7. Final CTA Banner
-- **Height**: 50vh
-- **Image**: Image 6 or Image 9
-- **Text alignment**: Center or lower-center
-- **Headline**: "The route is already moving."
-- **Body copy**: 1 sentence
-- **CTAs**: 2 buttons (primary + secondary)
+## Visual system
 
-### 8. Footer
-- **Links**: About, Collections, Archive, Contact
-- **Social**: Links to social profiles
-- **Legal**: Privacy, Terms, etc.
+- Base: `#0c1118`; text: `#edf1f7`; muted text: `#a9b8d0`.
+- Warm accent: `#d2a773` / `#e8b96b`.
+- Meridian accent: `#4ebcff`.
+- Use a darkened panel behind text rather than text shadow alone.
+- Keep one commerce bubble or commerce transition per section group.
+- Use the first image as the hero only; use distinct artwork for subsequent sections.
 
----
+## Responsive behavior
 
-## Color Palette
+- Desktop: two-column character feature and three-column chapter grid.
+- Tablet: two-column chapter grid and stacked character panels.
+- Mobile: single-column flow, left-aligned text, full-width CTAs.
+- Honor `prefers-reduced-motion`; no required hover or parallax interaction.
 
-| Element | Color | Usage |
-|---------|-------|-------|
-| Background | #0c1118 | Primary dark base |
-| Text (primary) | #edf1f7 | Main body text |
-| Text (secondary) | #a9b8d0 | Subtext / labels |
-| Accent (warm) | #d2a773 / #e8b96b | Chapter labels, CTAs |
-| Accent (cool) | #00d9ff / #0099ff | Portal/Meridian highlights |
-| Border | rgba(148, 163, 184, 0.2–0.25) | Cards, dividers |
+## Content and accessibility requirements
 
----
-
-## Typography
-
-| Element | Font | Size | Weight | Line Height |
-|---------|------|------|--------|-------------|
-| Page Headline | Cormorant Garamond | clamp(3rem, 5vw, 5rem) | 400 | 0.95 |
-| Section Title | Cormorant Garamond | clamp(2rem, 3.5vw, 3rem) | 400 | 1.05 |
-| Card Title | Cormorant Garamond | clamp(1.6rem, 2.6vw, 2.1rem) | 400 | 1.1 |
-| Body Text | System / Serif blend | 1rem–1.05rem | 400 | 1.7–1.8 |
-| Eyebrow | System | 0.72rem | 600 | 1.5 |
-| Button Text | System | 0.95rem | 600 | 1.4 |
-
----
-
-## Responsive Breakpoints
-
-| Breakpoint | Layout Changes |
-|-----------|-----------------|
-| Desktop (1240px+) | Full 2–3 column layouts |
-| Tablet (900px–1239px) | Character duo → stacked, chapter cards → 2-col |
-| Mobile (< 900px) | All sections → single column, hero text repositioned |
-
+- Narrative and CTA copy stays in HTML/Liquid, not inside artwork.
+- Every configured image requires meaningful alt text.
+- Heading hierarchy: one `h1`, then section `h2`s, then card `h3`s.
+- Links must be usable by keyboard and have visible focus states.
+- The collection URL is `/collections/carry-the-unknown` unless Shopify’s live handle differs.
