@@ -1,0 +1,208 @@
+{% comment %}
+  Meridian Files Hero Section
+  Full-bleed hero with narrative headline and dual CTAs
+{% endcomment %}
+
+<section class="mf-hero-section" aria-labelledby="mf-hero-headline">
+  <div class="mf-hero-wrapper" {% if section.settings.hero_image %}style="background-image: linear-gradient(135deg, rgba(12, 17, 24, 0.92), rgba(12, 17, 24, 0.65)), url('{{ section.settings.hero_image | image_url: width: 2560, height: 1440 }}'); background-size: cover; background-position: center;"{% endif %}>
+    <div class="mf-hero-content">
+      <div class="mf-hero-inner">
+        <span class="mf-eyebrow">{{ section.settings.eyebrow | default: 'Story-world / The Meridian Files' }}</span>
+        <h1 id="mf-hero-headline" class="mf-hero-title">{{ section.settings.hero_title | default: 'The Meridian Files' }}</h1>
+        <p class="mf-hero-subtitle">{{ section.settings.hero_subtitle | default: 'A map that moves. A door that remembers. A route that was waiting for you.' }}</p>
+        <div class="mf-hero-actions">
+          <a href="{{ section.settings.primary_link | default: '#' }}" class="mf-btn mf-btn-primary">{{ section.settings.primary_cta | default: 'Enter the Meridian Files' }}</a>
+          <a href="{{ section.settings.secondary_link | default: routes.root_url | append: 'collections/carry-the-unknown' }}" class="mf-btn mf-btn-secondary">{{ section.settings.secondary_cta | default: 'Explore Carry the Unknown' }}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .mf-hero-section {
+    background: #0c1118;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .mf-hero-wrapper {
+    position: relative;
+    min-height: 80vh;
+    display: flex;
+    align-items: flex-end;
+    padding: 60px 32px 80px;
+    background-attachment: fixed;
+  }
+
+  .mf-hero-content {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+
+  .mf-hero-inner {
+    max-width: 680px;
+  }
+
+  .mf-eyebrow {
+    display: inline-block;
+    color: #e8b96b;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+
+  .mf-hero-title {
+    font-family: Georgia, 'Cormorant Garamond', serif;
+    font-size: clamp(3rem, 7vw, 6.5rem);
+    line-height: 0.95;
+    color: #edf1f7;
+    margin: 0 0 24px 0;
+    font-weight: 400;
+  }
+
+  .mf-hero-subtitle {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #a9b8d0;
+    margin-bottom: 32px;
+    max-width: 520px;
+  }
+
+  .mf-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .mf-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+  }
+
+  .mf-btn-primary {
+    background: #d2a773;
+    color: #17191d;
+  }
+
+  .mf-btn-primary:hover {
+    background: #e8b96b;
+    transform: translateY(-2px);
+  }
+
+  .mf-btn-secondary {
+    background: transparent;
+    color: #edf1f7;
+    border-color: rgba(237, 241, 247, 0.35);
+  }
+
+  .mf-btn-secondary:hover {
+    border-color: #e8b96b;
+    color: #e8b96b;
+  }
+
+  .mf-btn:focus-visible {
+    outline: 3px solid #4ebcff;
+    outline-offset: 4px;
+  }
+
+  @media (max-width: 900px) {
+    .mf-hero-wrapper {
+      min-height: 60vh;
+      padding: 40px 24px 60px;
+    }
+
+    .mf-hero-title {
+      font-size: clamp(2.4rem, 5vw, 4rem);
+    }
+
+    .mf-hero-subtitle {
+      font-size: 1rem;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .mf-hero-wrapper {
+      min-height: 50vh;
+      padding: 32px 16px 48px;
+    }
+
+    .mf-hero-actions {
+      flex-direction: column;
+    }
+
+    .mf-btn {
+      width: 100%;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .mf-btn {
+      transition: none;
+    }
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Meridian Files Hero",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "hero_image",
+      "label": "Hero Background Image"
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow Text",
+      "default": "Story-world / The Meridian Files"
+    },
+    {
+      "type": "text",
+      "id": "hero_title",
+      "label": "Hero Title",
+      "default": "The Meridian Files"
+    },
+    {
+      "type": "textarea",
+      "id": "hero_subtitle",
+      "label": "Hero Subtitle",
+      "default": "A map that moves. A door that remembers. A route that was waiting for you."
+    },
+    {
+      "type": "url",
+      "id": "primary_link",
+      "label": "Primary CTA Link"
+    },
+    {
+      "type": "text",
+      "id": "primary_cta",
+      "label": "Primary CTA Text",
+      "default": "Enter the Meridian Files"
+    },
+    {
+      "type": "url",
+      "id": "secondary_link",
+      "label": "Secondary CTA Link"
+    },
+    {
+      "type": "text",
+      "id": "secondary_cta",
+      "label": "Secondary CTA Text",
+      "default": "Explore Carry the Unknown"
+    }
+  ]
+}
+{% endschema %}

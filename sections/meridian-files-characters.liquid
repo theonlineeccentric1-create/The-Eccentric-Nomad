@@ -1,0 +1,247 @@
+{% comment %}
+  Meridian Files Character Duo Section
+  Displays Aster Veyl and Seria Quill with bio and action links
+{% endcomment %}
+
+<section class="mf-characters-section" aria-labelledby="mf-characters-title">
+  <div class="mf-characters-wrapper">
+    <div class="mf-section-header">
+      <span class="mf-eyebrow">{{ section.settings.eyebrow | default: 'The companions' }}</span>
+      <h2 id="mf-characters-title" class="mf-section-title">{{ section.settings.title | default: 'Two travelers. Two truths.' }}</h2>
+    </div>
+
+    <div class="mf-characters-grid">
+      {% for block in section.blocks %}
+        {% if block.type == 'character' %}
+          <article class="mf-character-card" {{ block.shopify_attributes }}>
+            {% if block.settings.image %}
+              <div class="mf-character-image">
+                <img src="{{ block.settings.image | image_url: width: 1200, height: 900 }}" alt="{{ block.settings.image_alt | escape }}" loading="lazy">
+              </div>
+            {% endif %}
+            <div class="mf-character-content">
+              <span class="mf-eyebrow">{{ block.settings.role }}</span>
+              <h3 class="mf-character-name">{{ block.settings.name }}</h3>
+              <p class="mf-character-bio">{{ block.settings.bio }}</p>
+              {% if block.settings.link %}
+                <a href="{{ block.settings.link }}" class="mf-text-link">Meet {{ block.settings.name }} <span aria-hidden="true">→</span></a>
+              {% endif %}
+            </div>
+          </article>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<style>
+  .mf-characters-section {
+    background: #0c1118;
+    color: #edf1f7;
+    padding: 80px 32px;
+  }
+
+  .mf-characters-wrapper {
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+
+  .mf-section-header {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+
+  .mf-eyebrow {
+    display: inline-block;
+    color: #e8b96b;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+  .mf-section-title {
+    font-family: Georgia, 'Cormorant Garamond', serif;
+    font-size: clamp(2.4rem, 4vw, 3.6rem);
+    line-height: 1.05;
+    margin: 0;
+    font-weight: 400;
+  }
+
+  .mf-characters-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+  }
+
+  .mf-character-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(237, 241, 247, 0.12);
+    border-radius: 24px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+
+  .mf-character-card:hover {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: rgba(237, 241, 247, 0.24);
+    transform: translateY(-4px);
+  }
+
+  .mf-character-image {
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+  }
+
+  .mf-character-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+  }
+
+  .mf-character-card:hover .mf-character-image img {
+    transform: scale(1.04);
+  }
+
+  .mf-character-content {
+    padding: 32px 24px;
+  }
+
+  .mf-character-name {
+    font-family: Georgia, 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    line-height: 1.1;
+    margin: 12px 0 16px 0;
+    font-weight: 400;
+  }
+
+  .mf-character-bio {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #a9b8d0;
+    margin-bottom: 20px;
+  }
+
+  .mf-text-link {
+    display: inline-flex;
+    align-items: center;
+    color: #e8b96b;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+  }
+
+  .mf-text-link:hover {
+    gap: 4px;
+  }
+
+  .mf-text-link:focus-visible {
+    outline: 3px solid #4ebcff;
+    outline-offset: 4px;
+    border-radius: 4px;
+  }
+
+  @media (max-width: 900px) {
+    .mf-characters-section {
+      padding: 60px 24px;
+    }
+
+    .mf-characters-grid {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .mf-characters-section {
+      padding: 48px 16px;
+    }
+
+    .mf-character-content {
+      padding: 24px 16px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .mf-character-card,
+    .mf-character-image img,
+    .mf-text-link {
+      transition: none;
+    }
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Meridian Files Characters",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow Text",
+      "default": "The companions"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Section Title",
+      "default": "Two travelers. Two truths."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "character",
+      "name": "Character",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Character Image"
+        },
+        {
+          "type": "text",
+          "id": "image_alt",
+          "label": "Image Alt Text"
+        },
+        {
+          "type": "text",
+          "id": "role",
+          "label": "Role / Title"
+        },
+        {
+          "type": "text",
+          "id": "name",
+          "label": "Character Name"
+        },
+        {
+          "type": "textarea",
+          "id": "bio",
+          "label": "Character Bio"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Character Link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Meridian Files Characters",
+      "blocks": [
+        {
+          "type": "character"
+        },
+        {
+          "type": "character"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

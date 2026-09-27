@@ -1,0 +1,193 @@
+{% comment %}
+  Meridian Files Final CTA Section
+  Full-bleed closing banner with primary action
+{% endcomment %}
+
+<section class="mf-final-section" aria-labelledby="mf-final-headline" {% if section.settings.backdrop_image %}style="background-image: linear-gradient(rgba(12, 17, 24, 0.85), rgba(12, 17, 24, 0.85)), url('{{ section.settings.backdrop_image | image_url: width: 2560 }}'); background-size: cover; background-position: center;"{% endif %}>
+  <div class="mf-final-wrapper">
+    <div class="mf-final-content">
+      <p class="mf-eyebrow">{{ section.settings.eyebrow | default: 'The next signal' }}</p>
+      <h2 id="mf-final-headline" class="mf-final-title">{{ section.settings.title | default: 'The route is already moving.' }}</h2>
+      <p class="mf-final-text">{{ section.settings.text | default: 'Enter the Meridian Files' }}</p>
+      <div class="mf-final-actions">
+        <a href="{{ section.settings.primary_link | default: '#' }}" class="mf-btn mf-btn-primary">{{ section.settings.primary_cta | default: 'Read the Story' }}</a>
+        <a href="{{ section.settings.secondary_link | default: routes.root_url | append: 'collections/carry-the-unknown' }}" class="mf-btn mf-btn-secondary">{{ section.settings.secondary_cta | default: 'Shop Carry the Unknown' }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .mf-final-section {
+    background: #0c1118;
+    min-height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 32px;
+  }
+
+  .mf-final-wrapper {
+    max-width: 1180px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .mf-final-content {
+    text-align: center;
+    color: #edf1f7;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .mf-eyebrow {
+    display: inline-block;
+    color: #e8b96b;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .mf-final-title {
+    font-family: Georgia, 'Cormorant Garamond', serif;
+    font-size: clamp(2.4rem, 5vw, 4.5rem);
+    line-height: 1.05;
+    margin: 16px 0 24px 0;
+    font-weight: 400;
+  }
+
+  .mf-final-text {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #a9b8d0;
+    margin-bottom: 40px;
+  }
+
+  .mf-final-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .mf-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+  }
+
+  .mf-btn-primary {
+    background: #d2a773;
+    color: #17191d;
+  }
+
+  .mf-btn-primary:hover {
+    background: #e8b96b;
+    transform: translateY(-2px);
+  }
+
+  .mf-btn-secondary {
+    background: transparent;
+    color: #edf1f7;
+    border-color: rgba(237, 241, 247, 0.35);
+  }
+
+  .mf-btn-secondary:hover {
+    border-color: #e8b96b;
+    color: #e8b96b;
+  }
+
+  .mf-btn:focus-visible {
+    outline: 3px solid #4ebcff;
+    outline-offset: 4px;
+  }
+
+  @media (max-width: 900px) {
+    .mf-final-section {
+      padding: 60px 24px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .mf-final-section {
+      padding: 48px 16px;
+      min-height: auto;
+    }
+
+    .mf-final-actions {
+      flex-direction: column;
+    }
+
+    .mf-btn {
+      width: 100%;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .mf-btn {
+      transition: none;
+    }
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Meridian Files Final CTA",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "backdrop_image",
+      "label": "Backdrop Image"
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow Text",
+      "default": "The next signal"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "The route is already moving."
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Text",
+      "default": "Enter the Meridian Files"
+    },
+    {
+      "type": "url",
+      "id": "primary_link",
+      "label": "Primary CTA Link"
+    },
+    {
+      "type": "text",
+      "id": "primary_cta",
+      "label": "Primary CTA Text",
+      "default": "Read the Story"
+    },
+    {
+      "type": "url",
+      "id": "secondary_link",
+      "label": "Secondary CTA Link"
+    },
+    {
+      "type": "text",
+      "id": "secondary_cta",
+      "label": "Secondary CTA Text",
+      "default": "Shop Carry the Unknown"
+    }
+  ]
+}
+{% endschema %}

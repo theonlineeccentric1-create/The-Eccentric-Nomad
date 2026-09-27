@@ -1,0 +1,118 @@
+{% comment %}
+  Meridian Files Story Introduction Section
+  Editorial copy setting tone and establishing the world
+{% endcomment %}
+
+<section class="mf-intro-section" aria-labelledby="mf-intro-title">
+  <div class="mf-intro-wrapper">
+    <div class="mf-intro-content">
+      <span class="mf-eyebrow">{{ section.settings.eyebrow | default: 'A field note from Meridia' }}</span>
+      <h2 id="mf-intro-title" class="mf-intro-title">{{ section.settings.intro_title | default: 'Every route is a choice' }}</h2>
+      <p class="mf-intro-text">{{ section.settings.intro_text | default: 'Aster Veyl and Seria Quill do not travel to conquer the unknown. They travel to decide what the world deserves to remember.' }}</p>
+      <p class="mf-intro-subtext">{{ section.settings.intro_subtext | default: 'From the Silent Meridian to the map that lies beneath the map, each journey begins with one question: what has been hidden, and who is still looking for it?' }}</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .mf-intro-section {
+    background: #0c1118;
+    color: #edf1f7;
+    padding: 90px 32px;
+  }
+
+  .mf-intro-wrapper {
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+
+  .mf-intro-content {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .mf-eyebrow {
+    display: inline-block;
+    color: #e8b96b;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .mf-intro-title {
+    font-family: Georgia, 'Cormorant Garamond', serif;
+    font-size: clamp(2.4rem, 4vw, 3.6rem);
+    line-height: 1.05;
+    margin: 16px 0 32px 0;
+    font-weight: 400;
+  }
+
+  .mf-intro-text {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #a9b8d0;
+    margin-bottom: 24px;
+  }
+
+  .mf-intro-subtext {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #94a3b8;
+  }
+
+  @media (max-width: 900px) {
+    .mf-intro-section {
+      padding: 60px 24px;
+    }
+
+    .mf-intro-title {
+      font-size: clamp(2rem, 3vw, 2.8rem);
+    }
+  }
+
+  @media (max-width: 600px) {
+    .mf-intro-section {
+      padding: 48px 16px;
+    }
+
+    .mf-intro-text,
+    .mf-intro-subtext {
+      font-size: 0.95rem;
+    }
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Meridian Files Story Intro",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow Text",
+      "default": "A field note from Meridia"
+    },
+    {
+      "type": "text",
+      "id": "intro_title",
+      "label": "Title",
+      "default": "Every route is a choice"
+    },
+    {
+      "type": "textarea",
+      "id": "intro_text",
+      "label": "Main Text",
+      "default": "Aster Veyl and Seria Quill do not travel to conquer the unknown. They travel to decide what the world deserves to remember."
+    },
+    {
+      "type": "textarea",
+      "id": "intro_subtext",
+      "label": "Sub Text",
+      "default": "From the Silent Meridian to the map that lies beneath the map, each journey begins with one question: what has been hidden, and who is still looking for it?"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,174 @@
+{% comment %}
+  Meridian Files Archive / Lore Section
+  Links to field notes, journal, and expanded lore
+{% endcomment %}
+
+<section class="mf-archive-section" aria-labelledby="mf-archive-title">
+  <div class="mf-archive-wrapper">
+    <div class="mf-archive-content">
+      <span class="mf-eyebrow">{{ section.settings.eyebrow | default: 'Deeper into Meridia' }}</span>
+      <h2 id="mf-archive-title" class="mf-archive-title">{{ section.settings.title | default: 'Field Notes from the Meridian' }}</h2>
+      <p class="mf-archive-text">{{ section.settings.text | default: 'Fragments from observatories, archives, road journals, and the quiet edge of the map.' }}</p>
+      <div class="mf-archive-actions">
+        <a href="{{ section.settings.archive_link }}" class="mf-btn mf-btn-secondary">{{ section.settings.archive_cta | default: 'Browse the Archive' }}</a>
+        {% if section.settings.journal_link %}
+          <a href="{{ section.settings.journal_link }}" class="mf-btn mf-btn-secondary">{{ section.settings.journal_cta | default: 'View the Journal' }}</a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .mf-archive-section {
+    background: #0c1118;
+    color: #edf1f7;
+    padding: 90px 32px;
+  }
+
+  .mf-archive-wrapper {
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+
+  .mf-archive-content {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  .mf-eyebrow {
+    display: inline-block;
+    color: #e8b96b;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .mf-archive-title {
+    font-family: Georgia, 'Cormorant Garamond', serif;
+    font-size: clamp(2.4rem, 4vw, 3.6rem);
+    line-height: 1.05;
+    margin: 16px 0 32px 0;
+    font-weight: 400;
+  }
+
+  .mf-archive-text {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #a9b8d0;
+    margin-bottom: 32px;
+  }
+
+  .mf-archive-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .mf-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+  }
+
+  .mf-btn-secondary {
+    background: transparent;
+    color: #edf1f7;
+    border-color: rgba(237, 241, 247, 0.35);
+  }
+
+  .mf-btn-secondary:hover {
+    border-color: #e8b96b;
+    color: #e8b96b;
+  }
+
+  .mf-btn:focus-visible {
+    outline: 3px solid #4ebcff;
+    outline-offset: 4px;
+  }
+
+  @media (max-width: 900px) {
+    .mf-archive-section {
+      padding: 60px 24px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .mf-archive-section {
+      padding: 48px 16px;
+    }
+
+    .mf-archive-actions {
+      flex-direction: column;
+    }
+
+    .mf-btn {
+      width: 100%;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .mf-btn {
+      transition: none;
+    }
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Meridian Files Archive",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow Text",
+      "default": "Deeper into Meridia"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Field Notes from the Meridian"
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Description",
+      "default": "Fragments from observatories, archives, road journals, and the quiet edge of the map."
+    },
+    {
+      "type": "url",
+      "id": "archive_link",
+      "label": "Archive Link"
+    },
+    {
+      "type": "text",
+      "id": "archive_cta",
+      "label": "Archive CTA",
+      "default": "Browse the Archive"
+    },
+    {
+      "type": "url",
+      "id": "journal_link",
+      "label": "Journal Link (Optional)"
+    },
+    {
+      "type": "text",
+      "id": "journal_cta",
+      "label": "Journal CTA",
+      "default": "View the Journal"
+    }
+  ]
+}
+{% endschema %}
