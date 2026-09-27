@@ -1,0 +1,36 @@
+<section class="comic-story section-spacing">
+  <div class="container comic-story-grid">
+    <div class="comic-story-art">
+      {% if section.settings.image %}
+        {{ section.settings.image | image_url: width: 1200 | image_tag: loading: 'lazy', alt: 'Aster Veyl and Sierra Quill exploring the Silent Meridian' }}
+      {% else %}
+        <div class="comic-placeholder" role="img" aria-label="Comic story artwork placeholder"><span>Artwork coming soon</span></div>
+      {% endif %}
+    </div>
+    <div class="comic-story-copy">
+      <p class="eyebrow">{{ section.settings.eyebrow }}</p>
+      <h2>{{ section.settings.heading }}</h2>
+      <p>{{ section.settings.intro }}</p>
+      <div class="comic-panels" aria-label="Story highlights">
+        <div class="comic-panel"><span>01</span><strong>Aster Veyl</strong><small>Warden of the Silent Meridian</small></div>
+        <div class="comic-panel"><span>02</span><strong>Sierra Quill</strong><small>Cartographer of impossible roads</small></div>
+      </div>
+      <a class="button-secondary" href="{{ section.settings.button_link }}" data-track-event="story_cta">{{ section.settings.button_label }}</a>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Comic Story",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "The Silent Meridian" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Two wanderers. Infinite worlds." },
+    { "type": "textarea", "id": "intro", "label": "Intro", "default": "Follow Aster Veyl and Sierra Quill across a living comic-book universe." },
+    { "type": "image_picker", "id": "image", "label": "Artwork" },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Read the Chapter" },
+    { "type": "url", "id": "button_link", "label": "Button link" }
+  ],
+  "presets": [{ "name": "Comic Story" }]
+}
+{% endschema %}

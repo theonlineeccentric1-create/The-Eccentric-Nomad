@@ -1,78 +1,76 @@
 {
   "sections": {
-    "announcement-bar": {
-      "type": "announcement-bar",
-      "settings": {
-        "text": "Free shipping on all orders over $150"
-      }
-    },
-    "header": {
-      "type": "header",
-      "settings": {
-        "menu": "main-menu"
-      }
-    },
-    "footer": {
-      "type": "footer",
-      "settings": {
-        "menu": "footer"
-      }
-    },
     "hero": {
       "type": "hero-banner",
       "settings": {
         "heading": "Travel light. Live richly.",
-        "subheading": "Curated essentials for the modern explorer.",
-        "button_label": "Shop New Arrivals",
-        "button_link": "/collections/all",
+        "subheading": "Enter the illustrated universe of Aster Veyl and Sierra Quill, then discover objects with stories of their own.",
+        "button_label": "Enter the Story",
+        "button_link": "/pages/journal",
         "image": "shopify://shop_images/luxury-hero.jpg"
+      }
+    },
+    "story": {
+      "type": "comic-story",
+      "settings": {
+        "eyebrow": "The Silent Meridian",
+        "heading": "Two wanderers. Infinite worlds.",
+        "intro": "Follow Aster Veyl and Sierra Quill across a living comic-book universe where every relic, room, and world opens another chapter.",
+        "button_label": "Read the Chapter",
+        "button_link": "/pages/journal"
       }
     },
     "clock": {
       "type": "digital-clock",
-      "settings": {
-        "title": "Global Time"
-      }
+      "settings": { "title": "Global Time" }
     },
     "categories": {
       "type": "featured-categories",
-      "settings": {
-        "heading": "Shop by Mood"
-      }
+      "settings": { "heading": "Shop by Mood" }
     },
     "featured-products": {
       "type": "featured-products",
+      "settings": { "heading": "Featured Picks", "collection": "frontpage" }
+    },
+    "membership": {
+      "type": "membership-tiers",
       "settings": {
-        "heading": "Featured Picks",
-        "collection": "frontpage"
+        "eyebrow": "Choose your path",
+        "heading": "Find your place in the Cafe",
+        "intro": "Begin as a Traveller, collaborate as a Wise or Student member, or build new worlds as a Creator. Membership products and access rules should be configured in Shopify and your community platform.",
+        "button_label": "Explore Memberships",
+        "button_link": "/pages/membership"
       }
     },
     "brand-story": {
       "type": "brand-story",
       "settings": {
         "heading": "Built for curious living",
-        "text": "The Eccentric Nomad brings together product design, lifestyle storytelling, and practical travel-ready essentials for modern life."
+        "text": "The Eccentric Nomad brings together rare finds, nostalgic objects, comic storytelling, and a community of eccentric people exploring new worlds."
       }
+    },
+    "trust": {
+      "type": "trust-bar",
+      "settings": { "heading": "Shop with confidence" }
     },
     "testimonials": {
       "type": "testimonials",
-      "settings": {
-        "heading": "Customer Notes"
-      }
+      "settings": { "heading": "Customer Notes" }
     },
     "newsletter": {
       "type": "newsletter",
-      "settings": {
-        "heading": "Stay in the loop"
-      }
+      "settings": { "heading": "Stay in the loop" }
     }
   },
   "order": [
     "hero",
+    "story",
     "clock",
     "categories",
     "featured-products",
+    "membership",
     "brand-story",
+    "trust",
     "testimonials",
     "newsletter"
   ]

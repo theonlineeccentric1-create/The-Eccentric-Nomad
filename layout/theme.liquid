@@ -7,26 +7,26 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <title>
-      {{ page_title }}
-      {% if current_tags %} – tagged "{{ current_tags | join: ', ' }}"{% endif %}
-      {% if current_page != 1 %} – Page {{ current_page }}{% endif %}
-      {% unless page_title contains shop.name %} – {{ shop.name }}{% endunless %}
-    </title>
-    {% if page_description %}
-      <meta name="description" content="{{ page_description | escape }}">
-    {% endif %}
+    <title>{{ page_title }}{% unless page_title contains shop.name %} – {{ shop.name }}{% endunless %}</title>
+    {% if page_description %}<meta name="description" content="{{ page_description | escape }}">{% endif %}
+    <link rel="canonical" href="{{ canonical_url }}">
     {{ content_for_header }}
     {{ 'application.css' | asset_url | stylesheet_tag }}
+    {% if template.name == 'product' %}
+      {% assign current_product = product %}
+      <script type="application/ld+json">
+        {{ current_product | structured_data }}
+      </script>
+    {% endif %}
+    <script>
+      window.ShopifyAnalytics = window.ShopifyAnalytics || {};
+      window.ShopifyAnalytics.brand = 'The Eccentric Nomad';
+    </script>
   </head>
   <body class="template-{{ template.name }}">
     {% section 'announcement-bar' %}
     {% section 'header' %}
-
-    <main id="MainContent" class="main-content" role="main">
-      {{ content_for_layout }}
-    </main>
-
+    <main id="MainContent" class="main-content" role="main">{{ content_for_layout }}</main>
     {% section 'footer' %}
     {{ 'custom.js' | asset_url | script_tag }}
   </body>

@@ -1,0 +1,32 @@
+<section class="membership-tiers section-spacing" id="memberships">
+  <div class="container">
+    <div class="section-header membership-heading">
+      <p class="eyebrow">{{ section.settings.eyebrow }}</p>
+      <h2>{{ section.settings.heading }}</h2>
+      <p>{{ section.settings.intro }}</p>
+    </div>
+    <div class="membership-grid">
+      <article class="membership-card"><span class="membership-audience">All ages</span><h3>The Eccentric Traveller</h3><p class="membership-price">Free</p><p>Visit every room, join conversations, and share ideas with the community.</p><a href="/account/register" data-track-event="membership_traveller">Join free</a></article>
+      <article class="membership-card"><span class="membership-audience">All ages</span><h3>The Eccentric Wanderer</h3><p class="membership-price">$9.99 <small>/ month</small></p><p>Traveller access plus member pricing, previews, and early looks at new worlds.</p><a href="/products/eccentric-wanderer" data-track-event="membership_wanderer">Explore tier</a></article>
+      <article class="membership-card"><span class="membership-audience">18 and under</span><h3>Student Collaborator</h3><p class="membership-price">$15.99 <small>/ month</small></p><p>Moderated collaboration tools and early access to rooms selected for young members.</p><a href="/products/student-collaborator" data-track-event="membership_student">Explore tier</a></article>
+      <article class="membership-card"><span class="membership-audience">19 and up</span><h3>Wise Collaborator</h3><p class="membership-price">$15.99 <small>/ month</small></p><p>Collaboration tools for adults, subject to community rules and approval workflows.</p><a href="/products/wise-collaborator" data-track-event="membership_wise">Explore tier</a></article>
+      <article class="membership-card membership-card-featured"><span class="membership-audience">18 and under</span><h3>Apprentice Creator</h3><p class="membership-price">$24.99 <small>/ month</small></p><p>Create worlds under review, access creator guides, and participate in age-appropriate contests.</p><a href="/products/apprentice-creator" data-track-event="membership_apprentice">Explore tier</a></article>
+      <article class="membership-card membership-card-featured"><span class="membership-audience">19 and up</span><h3>Wizard Creator</h3><p class="membership-price">$29.99 <small>/ month</small></p><p>Create worlds subject to approval, access creator resources, and enter eligible contests.</p><a href="/products/wizard-creator" data-track-event="membership_wizard">Explore tier</a></article>
+    </div>
+    <p class="membership-note">Membership benefits, age verification, moderation, payouts, taxes, refunds, and creator terms must be implemented and reviewed before launch. See the <a href="/pages/creator-policy">Creator Policy</a>.</p>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Membership tiers",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Choose your path" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Find your place in the Cafe" },
+    { "type": "textarea", "id": "intro", "label": "Intro" },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Explore Memberships" },
+    { "type": "url", "id": "button_link", "label": "Button link" }
+  ],
+  "presets": [{ "name": "Membership tiers" }]
+}
+{% endschema %}
