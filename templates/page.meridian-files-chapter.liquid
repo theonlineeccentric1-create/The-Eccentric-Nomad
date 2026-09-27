@@ -1,0 +1,280 @@
+{% comment %}
+  Meridian Files Chapter Page Template
+  Displays a single chapter with narrative, imagery, and commerce integration.
+  Assign this template to a page via Settings > Theme > Page templates in Shopify admin.
+{% endcomment %}
+
+<div class="mf-chapter-page">
+  <article class="mf-chapter-article" role="main">
+    {% if page.metafields.custom.chapter_hero_image %}
+      <div class="mf-chapter-hero">
+        <img src="{{ page.metafields.custom.chapter_hero_image.value | image_url: width: 2400, height: 1200 }}" alt="{{ page.metafields.custom.chapter_hero_alt.value | escape }}" loading="eager">
+      </div>
+    {% endif %}
+
+    <div class="mf-chapter-content">
+      <header class="mf-chapter-header">
+        <span class="mf-eyebrow">{{ page.metafields.custom.chapter_number.value | default: 'The Meridian Files' }}</span>
+        <h1 class="mf-chapter-title">{{ page.title }}</h1>
+        <p class="mf-chapter-subtitle">{{ page.metafields.custom.chapter_subtitle.value }}</p>
+      </header>
+
+      <div class="mf-chapter-body">
+        {{ page.content }}
+      </div>
+
+      {% if page.metafields.custom.chapter_collection_handle %}
+        <aside class="mf-chapter-commerce">
+          <p class="mf-eyebrow">For this chapter</p>
+          <h3>Carry the Unknown</h3>
+          <p>{{ page.metafields.custom.chapter_collection_description.value | default: 'Travel objects for the journey.' }}</p>
+          <a href="{{ routes.root_url }}collections/{{ page.metafields.custom.chapter_collection_handle.value }}" class="mf-btn mf-btn-primary">Explore Collection</a>
+        </aside>
+      {% endif %}
+
+      <nav class="mf-chapter-nav">
+        {% if page.metafields.custom.previous_chapter_link %}
+          <a href="{{ page.metafields.custom.previous_chapter_link.value }}" class="mf-nav-link mf-nav-prev"><span>←</span> Previous Chapter</a>
+        {% endif %}
+        <a href="/pages/meridian-files" class="mf-nav-link mf-nav-home">Back to The Meridian Files</a>
+        {% if page.metafields.custom.next_chapter_link %}
+          <a href="{{ page.metafields.custom.next_chapter_link.value }}" class="mf-nav-link mf-nav-next">Next Chapter <span>→</span></a>
+        {% endif %}
+      </nav>
+    </div>
+  </article>
+</div>
+
+<style>
+  .mf-chapter-page {
+    background: #0c1118;
+    color: #edf1f7;
+    min-height: 100vh;
+  }
+
+  .mf-chapter-article {
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+
+  .mf-chapter-hero {
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    overflow: hidden;
+    background: #111d27;
+  }
+
+  .mf-chapter-hero img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .mf-chapter-content {
+    padding: 80px 32px;
+  }
+
+  .mf-chapter-header {
+    margin-bottom: 60px;
+    max-width: 800px;
+  }
+
+  .mf-eyebrow {
+    display: inline-block;
+    color: #e8b96b;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .mf-chapter-title {
+    font-family: Georgia, 'Cormorant Garamond', serif;
+    font-size: clamp(2.4rem, 5vw, 4.5rem);
+    line-height: 1.05;
+    margin: 16px 0 20px 0;
+    font-weight: 400;
+  }
+
+  .mf-chapter-subtitle {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #a9b8d0;
+    margin: 0;
+  }
+
+  .mf-chapter-body {
+    max-width: 760px;
+    font-size: 1rem;
+    line-height: 1.85;
+    color: #c5d1df;
+    margin-bottom: 80px;
+  }
+
+  .mf-chapter-body p {
+    margin-bottom: 24px;
+  }
+
+  .mf-chapter-body h2 {
+    font-family: Georgia, 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    line-height: 1.1;
+    margin: 48px 0 24px 0;
+    color: #edf1f7;
+    font-weight: 400;
+  }
+
+  .mf-chapter-body h3 {
+    font-family: Georgia, 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    line-height: 1.2;
+    margin: 40px 0 20px 0;
+    color: #d2a773;
+    font-weight: 400;
+  }
+
+  .mf-chapter-body strong {
+    color: #d2a773;
+    font-weight: 600;
+  }
+
+  .mf-chapter-body em {
+    color: #4ebcff;
+    font-style: italic;
+  }
+
+  .mf-chapter-commerce {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(237, 241, 247, 0.12);
+    border-radius: 20px;
+    padding: 40px 32px;
+    max-width: 600px;
+    margin-bottom: 80px;
+    text-align: center;
+  }
+
+  .mf-chapter-commerce h3 {
+    font-family: Georgia, 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    margin: 16px 0 20px 0;
+  }
+
+  .mf-chapter-commerce p {
+    color: #a9b8d0;
+    margin-bottom: 24px;
+  }
+
+  .mf-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+  }
+
+  .mf-btn-primary {
+    background: #d2a773;
+    color: #17191d;
+  }
+
+  .mf-btn-primary:hover {
+    background: #e8b96b;
+    transform: translateY(-2px);
+  }
+
+  .mf-btn:focus-visible {
+    outline: 3px solid #4ebcff;
+    outline-offset: 4px;
+  }
+
+  .mf-chapter-nav {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 80px;
+    padding-top: 60px;
+    border-top: 1px solid rgba(237, 241, 247, 0.1);
+  }
+
+  .mf-nav-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 20px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(237, 241, 247, 0.12);
+    border-radius: 12px;
+    color: #edf1f7;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    gap: 8px;
+  }
+
+  .mf-nav-link:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(232, 185, 107, 0.35);
+    color: #e8b96b;
+  }
+
+  .mf-nav-link:focus-visible {
+    outline: 3px solid #4ebcff;
+    outline-offset: 4px;
+  }
+
+  .mf-nav-home {
+    grid-column: 2;
+  }
+
+  @media (max-width: 900px) {
+    .mf-chapter-content {
+      padding: 60px 24px;
+    }
+
+    .mf-chapter-commerce {
+      padding: 32px 24px;
+    }
+
+    .mf-chapter-nav {
+      grid-template-columns: 1fr;
+    }
+
+    .mf-nav-home {
+      grid-column: auto;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .mf-chapter-content {
+      padding: 48px 16px;
+    }
+
+    .mf-chapter-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+    }
+
+    .mf-chapter-body {
+      font-size: 0.95rem;
+      line-height: 1.8;
+    }
+
+    .mf-chapter-commerce {
+      padding: 24px 16px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .mf-btn,
+    .mf-nav-link {
+      transition: none;
+    }
+  }
+</style>

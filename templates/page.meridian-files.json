@@ -1,1 +1,132 @@
-{"sections":{"main":{"type":"meridian-files-homepage","settings":{}}},"order":["main"]}
+{
+  "sections": {
+    "hero": {
+      "type": "meridian-files-hero",
+      "settings": {
+        "eyebrow": "Story-world / The Meridian Files",
+        "hero_title": "The Meridian Files",
+        "hero_subtitle": "A map that moves. A door that remembers. A route that was waiting for you.",
+        "primary_cta": "Enter the Meridian Files",
+        "secondary_cta": "Explore Carry the Unknown"
+      }
+    },
+    "intro": {
+      "type": "meridian-files-story-intro",
+      "settings": {
+        "eyebrow": "A field note from Meridia",
+        "intro_title": "Every route is a choice",
+        "intro_text": "Aster Veyl and Seria Quill do not travel to conquer the unknown. They travel to decide what the world deserves to remember.",
+        "intro_subtext": "From the Silent Meridian to the map that lies beneath the map, each journey begins with one question: what has been hidden, and who is still looking for it?"
+      }
+    },
+    "characters": {
+      "type": "meridian-files-characters",
+      "settings": {
+        "eyebrow": "The companions",
+        "title": "Two travelers. Two truths."
+      },
+      "blocks": {
+        "character-1": {
+          "type": "character",
+          "settings": {
+            "role": "Navigator & Cartographer",
+            "name": "Seria Quill",
+            "bio": "Keeper of unofficial routes. Seria has walked the unmapped roads between Meridia's fractured territories, learning which maps lie and which ones remember. She collects the routes that weren't supposed to exist.",
+            "link": "/pages/seria-quill"
+          }
+        },
+        "character-2": {
+          "type": "character",
+          "settings": {
+            "role": "Breach Warden",
+            "name": "Aster Veyl",
+            "bio": "Guardian of the line between memory and passage. Aster stands at the threshold where the known world edges into the Meridian, watching for arrivals and departures. She knows what it means to hold a breach open.",
+            "link": "/pages/aster-veyl"
+          }
+        }
+      }
+    },
+    "chapters": {
+      "type": "meridian-files-chapters",
+      "settings": {
+        "eyebrow": "The archive",
+        "title": "Routes already in motion."
+      },
+      "blocks": {
+        "chapter-1": {
+          "type": "chapter",
+          "settings": {
+            "number": "Chapter 01",
+            "title": "The Map That Lied",
+            "summary": "Seria and Aster arrive at a ruined observatory where a compass holds the answer to a question no one thought to ask. The breach opens. The map was never the territory.",
+            "link": "/pages/meridian-files-chapter-01",
+            "cta": "Read Chapter"
+          }
+        },
+        "chapter-2": {
+          "type": "chapter",
+          "settings": {
+            "number": "Chapter 02",
+            "title": "The Signal",
+            "summary": "Coming soon. The next route is already being traced.",
+            "link": "/pages/meridian-files-chapter-02",
+            "cta": "Read Chapter"
+          }
+        },
+        "chapter-3": {
+          "type": "chapter",
+          "settings": {
+            "number": "Chapter 03",
+            "title": "The Exit",
+            "summary": "Coming soon. Every ending is a new beginning.",
+            "link": "/pages/meridian-files-chapter-03",
+            "cta": "Read Chapter"
+          }
+        }
+      }
+    },
+    "collection-bridge": {
+      "type": "meridian-files-collection-bridge",
+      "settings": {
+        "eyebrow": "For the journey",
+        "title": "Carry the Unknown",
+        "text": "Travel objects for the road between maps and memory. Every item in this collection is chosen to accompany the story—practical companions for uncertain paths.",
+        "collection_link": "/collections/carry-the-unknown",
+        "cta": "Shop the Collection"
+      }
+    },
+    "archive": {
+      "type": "meridian-files-archive",
+      "settings": {
+        "eyebrow": "Deeper into Meridia",
+        "title": "Field Notes from the Meridian",
+        "text": "Fragments from observatories, archives, road journals, and the quiet edge of the map. Every field note is a piece of the story before the story.",
+        "archive_link": "/pages/meridian-archive",
+        "archive_cta": "Browse the Archive",
+        "journal_link": "/pages/meridian-journal",
+        "journal_cta": "View the Journal"
+      }
+    },
+    "final-cta": {
+      "type": "meridian-files-final-cta",
+      "settings": {
+        "eyebrow": "The next signal",
+        "title": "The route is already moving.",
+        "text": "Enter the Meridian Files and discover what lies beyond the map.",
+        "primary_link": "/pages/meridian-files-chapter-01",
+        "primary_cta": "Read the Story",
+        "secondary_link": "/collections/carry-the-unknown",
+        "secondary_cta": "Shop Carry the Unknown"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "intro",
+    "characters",
+    "chapters",
+    "collection-bridge",
+    "archive",
+    "final-cta"
+  ]
+}
