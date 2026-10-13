@@ -1,0 +1,4 @@
+Handle,Title,Body (HTML),Vendor,Type,Tags,Published,Option1 Name,Option1 Value,Variant SKU,Variant Price,Variant Inventory Qty,Variant Requires Shipping,Variant Taxable,Image Src
+example-product,Example Product,"<strong>Example description</strong> with story copy.",The Eccentric Nomad,Merch,"featured,story",TRUE,Title,Default,EX-001,79.00,10,TRUE,TRUE,https://example.com/assets/example-product.jpg
+membership-traveller,The Eccentric Traveller,"Free membership tier - visitor access.",The Eccentric Nomad,Membership,"membership,free",TRUE,Title,Default,MT-TRAVELLER,0.00,unlimited,FALSE,FALSE,
+membership-wizard,Wizard Creator,"Wizard Creator membership - full creator tools.",The Eccentric Nomad,Membership,"membership,premium",TRUE,Title,Default,MT-WIZARD,29.99,unlimited,FALSE,TRUE,
