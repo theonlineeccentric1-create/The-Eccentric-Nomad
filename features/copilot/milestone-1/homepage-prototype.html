@@ -1,0 +1,110 @@
+<!--
+  Homepage prototype for The Eccentric Nomad
+  Location: features/copilot/milestone-1/homepage-prototype.html
+  This is a static prototype (self-contained) using simple HTML and minimal inline styles so it can be reviewed quickly.
+  To integrate into the site, extract sections into your layout and partials and replace placeholder images/content with real assets.
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>The Eccentric Nomad — Prototype Homepage</title>
+  <style>
+    /* Minimal responsive layout styles for the prototype */
+    :root{--accent:#b33;--muted:#666}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.4;margin:0;color:#111}
+    .container{max-width:1000px;margin:0 auto;padding:20px}
+    .hero{display:flex;align-items:center;justify-content:center;background:#111;color:#fff;min-height:60vh;background-size:cover;background-position:center;padding:48px 20px}
+    .hero-inner{max-width:920px;text-align:center}
+    .eyebrow{font-size:14px;color:rgba(255,255,255,0.9);text-transform:uppercase;letter-spacing:1px}
+    h1{font-size:clamp(28px,5vw,48px);margin:12px 0}
+    p.lead{font-size:18px;color:rgba(255,255,255,0.9);max-width:720px;margin:0 auto}
+    .cta{display:inline-block;margin-top:20px;padding:12px 18px;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none}
+
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+    .card{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+    .card img{width:100%;height:160px;object-fit:cover;display:block}
+    .card-body{padding:12px}
+    .card h3{margin:0 0 8px;font-size:18px}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+
+    .story{display:flex;gap:16px;align-items:center;margin-top:30px}
+    .story img{width:220px;height:140px;object-fit:cover;border-radius:8px}
+
+    footer{margin-top:40px;padding:20px 0;color:var(--muted);font-size:14px;text-align:center}
+
+    @media (max-width:800px){
+      .cards{grid-template-columns:repeat(2,1fr)}
+      .story{flex-direction:column;align-items:flex-start}
+      .story img{width:100%;height:auto}
+    }
+    @media (max-width:480px){
+      .cards{grid-template-columns:1fr}
+      .container{padding:16px}
+    }
+  </style>
+</head>
+<body>
+  <div class="hero" style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder');">
+    <div class="hero-inner">
+      <div class="eyebrow">The Eccentric Nomad</div>
+      <h1>Curated travel stories and practical guides for the adventurous wanderer</h1>
+      <p class="lead">Real itineraries, honest reviews, and photography from road trips, remote stays, and hidden cultural corners. New stories posted every month.</p>
+      <a class="cta" href="#contact">Work with me / Contact</a>
+    </div>
+  </div>
+
+  <main class="container">
+    <section aria-labelledby="featured-destinations">
+      <h2 id="featured-destinations">Featured destinations</h2>
+      <div class="cards">
+        <article class="card">
+          <img alt="Coastal town" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder">
+          <div class="card-body">
+            <h3>Madeira Coastline</h3>
+            <p>Cliffs, levada walks, and the best seafood shacks between Funchal and Porto Moniz.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img alt="Mountain village" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder">
+          <div class="card-body">
+            <h3>Highland Trails</h3>
+            <p>Backcountry hikes, cozy guesthouses, and how to travel light in colder climates.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img alt="Market scene" src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder">
+          <div class="card-body">
+            <h3>City Markets & Micro-restaurants</h3>
+            <p>Finding the best local meals in city backstreets and how to approach food culture respectfully.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="featured-story">
+      <h2 id="featured-story">Featured story</h2>
+      <div class="story">
+        <img alt="Journal photo" src="https://images.unsplash.com/photo-1470770903676-69b98201ea1c?q=80&w=1000&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder">
+        <div>
+          <h3>How a two-week island road trip changed my travel priorities</h3>
+          <p class="lead" style="margin-top:6px">An honest recount of small guesthouses, unexpected kindness, and practical tips for planning your own relaxed trip.</p>
+          <p style="margin-top:8px"><a href="#" style="color:var(--accent);text-decoration:none">Read the full story →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">Get in touch</h2>
+      <p>For collaborations, inquiries, or to commission a tailored itinerary, email <a href="mailto:hello@example.com">hello@example.com</a> or use the contact page.</p>
+      <p><a class="cta" href="mailto:hello@example.com">Contact the Eccentric Nomad</a></p>
+    </section>
+
+    <footer>
+      © The Eccentric Nomad — Built for prototype review. Replace with site footer when integrating.
+    </footer>
+  </main>
+</body>
+</html>
