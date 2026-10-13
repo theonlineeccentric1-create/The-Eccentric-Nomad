@@ -14,9 +14,17 @@ The theme now includes:
 - Event hooks for analytics through `window.dataLayer`
 - Mobile-first styling and accessible image/heading patterns
 
+## Launch readiness next pass
+
+Before production launch, complete the required storefront, product, and policy setup steps in the linked launch checklist:
+
+- `docs/LAUNCH-READINESS-CHECKLIST.md`
+
+The next pass focuses on route validation, real collection/product setup, membership entitlement configuration, legal compliance, and pre-launch QA.
+
 ## Membership model
 
-Membership checkout should be represented by Shopify products or a dedicated subscription solution, while entitlements should be enforced by the community backend. The storefront presents these paths:
+Membership checkout should be represented by Shopify products or a dedicated subscription solution, while entitlements should be enforced by the community backend. The storefront presents these plans and should remain aligned with the real storefront configuration.
 
 | Tier | Price | Audience |
 | --- | ---: | --- |
@@ -27,7 +35,7 @@ Membership checkout should be represented by Shopify products or a dedicated sub
 | Apprentice Creator | $24.99/month | 18 and under |
 | Wizard Creator | $29.99/month | 19 and up |
 
-Before launch, implement age verification, parental/guardian processes where required, moderation, room permissions, refunds, taxes, creator payout rules, and reviewed Creator Policy terms. Do not rely on front-end links alone to enforce access.
+Before launch, implement age verification, parental/guardian processes where required, moderation, room permissions, refunds, taxes, creator payout rules, and reviewed Creator Policy terms. Do not enable full community participation until these safeguards are active.
 
 ## Recommended architecture
 
@@ -45,7 +53,7 @@ Use a server-side webhook or trusted integration to update community entitlement
 
 ## Analytics and marketing setup
 
-The theme includes a small `dataLayer` event hook, but it does **not** include hard-coded tracking IDs. Configure the Shopify-approved Meta pixel/app, Google Analytics, consent management, and server-side conversion tracking through their official dashboards. Obtain consent before non-essential tracking and document data retention and privacy choices.
+The theme includes a small `dataLayer` event hook, but it does **not** include hard-coded tracking IDs. Configure the Shopify-approved Meta pixel/app, Google Analytics, consent management, and server-side tracking only after testing events in staging.
 
 Recommended events to wire to the analytics platform:
 
@@ -73,4 +81,4 @@ Recommended events to wire to the analytics platform:
 
 ## Security note
 
-Credentials visible in copied email content or local files should be treated as compromised. Rotate Shopify, WordPress, Stripe, Meta, email, hosting, and database credentials; enable MFA; and remove secrets from messages and repositories.
+Credentials visible in copied email content or local files should be treated as compromised. Rotate Shopify, WordPress, Stripe, Meta, email, hosting, and database credentials; enable MFA; and remove unnecessary local copies. Never include credentials in theme or repo files.
