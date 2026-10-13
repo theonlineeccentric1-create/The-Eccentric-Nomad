@@ -1,0 +1,27 @@
+@import "variables";
+
+/* buttons, cards, info blocks */
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  border: 0;
+}
+.btn-primary { background: $accent; color: #fff; box-shadow: 0 6px 18px rgba(139,61,46,0.12); }
+.btn-secondary { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.18); }
+
+/* cards */
+.content-card, .info-card, .stat-card, .image-card {
+  background: $panel;
+  padding: 18px;
+  border-radius: $radius;
+  border: 1px solid $line;
+}
+
+/* three-col utilities */
+.three-col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }

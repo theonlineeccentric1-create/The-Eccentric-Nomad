@@ -1,0 +1,31 @@
+@import "variables";
+
+/* reset-ish */
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: $bg;
+  color: $ink;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+  max-width: $max-width;
+  margin: 0 auto;
+  padding: 0 $page-padding;
+}
+
+/* topbar */
+.topbar { background: $panel; border-bottom: 1px solid $line; }
+
+/* basic headings */
+h1 { margin: 0 0 .5rem 0; }
+h2, h3 { margin: 0 0 .5rem 0; }
+
+/* helpers */
+.eyebrow { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; opacity: .9; margin-bottom: .5rem; color: $muted; }
+.lead { font-size: 18px; color: rgba(0,0,0,.9); max-width: 720px; }

@@ -1,0 +1,16 @@
+@import "variables";
+
+/* utility classes and responsive breakpoints */
+.text-muted { color: $muted; }
+.center { text-align: center; }
+
+@media (max-width: $break-md) {
+  .two-col { grid-template-columns: 1fr; }
+  .three-col { grid-template-columns: 1fr; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .page-hero { padding: 56px 0; }
+}
+@media (max-width: $break-sm) {
+  .stats-grid { grid-template-columns: 1fr; }
+  .page-hero h1 { font-size: 28px; }
+}

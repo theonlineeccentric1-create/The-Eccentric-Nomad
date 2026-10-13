@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{% if page.title %}{{ page.title }} — {% endif %}{{ site.title | default: "The Eccentric Nomad" }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}" />
+  {% if site.google_analytics %}<!-- GA snippet could go here -->{% endif %}
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="brand">
+        <a href="{{ '/' | relative_url }}" aria-label="{{ site.title | default: 'The Eccentric Nomad' }}" style="text-decoration:none;color:inherit;">
+          {{ site.title | default: "The Eccentric Nomad" }}
+        </a>
+      </div>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="{{ '/' | relative_url }}">Home</a>
+        <a href="{{ '/about/' | relative_url }}">About</a>
+        <a href="{{ '/destinations/' | relative_url }}">Destinations</a>
+        <a href="{{ '/journal/' | relative_url }}">Journal</a>
+        <a href="{{ '/contact/' | relative_url }}">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  {%- comment -%}
+    Page hero: pages may set `hero_image` in front matter and `hero_classes`.
+    Example front matter:
+      hero_image: /assets/images/hero-about.jpg
+      hero_classes: page-hero--about
+  {%- endcomment -%}
+  {% if page.hero_image or page.hero_classes %}
+    <section class="page-hero {{ page.hero_classes | default: '' }}"
+             {% if page.hero_image %}style="background-image: linear-gradient(135deg, rgba(17,17,17,0.65), rgba(17,17,17,0.35)), url('{{ page.hero_image | relative_url }}');"{% endif %}>
+      <div class="container">
+        {% if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}
+        {% if page.title %}<h1>{{ page.title }}</h1>{% endif %}
+        {% if page.hero_lead %}<p class="lead">{{ page.hero_lead }}</p>{% endif %}
+        {% if page.hero_cta %}
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="{{ page.hero_cta.href | relative_url }}">{{ page.hero_cta.text }}</a>
+            {% if page.hero_cta_secondary %}
+              <a class="btn btn-secondary" href="{{ page.hero_cta_secondary.href | relative_url }}">{{ page.hero_cta_secondary.text }}</a>
+            {% endif %}
+          </div>
+        {% endif %}
+      </div>
+    </section>
+  {% endif %}
+
+  <main role="main" class="site-main">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container" style="padding:28px 0; text-align:center; color:var(--muted);">
+      <small>© {{ site.title | default: "The Eccentric Nomad" }}{% if site.author %} — {{ site.author }}{% endif %}</small>
+    </div>
+  </footer>
+
+  <!-- Optional: site scripts -->
+  {% if site.assets_js %}
+    <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+  {% endif %}
+</body>
+</html>
