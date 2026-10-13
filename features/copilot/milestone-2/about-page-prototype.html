@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>About — The Eccentric Nomad</title>
+  <style>
+    :root { --bg:#f7f4ee; --panel:#fff; --ink:#1a1a1a; --muted:#5a5a5a; --accent:#8b3d2e; --accent-soft:#f3e2df; --line:#e7e0d8; }
+    * { box-sizing: border-box; }
+    body {
+      margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--ink); line-height:1.6;
+    }
+    .container { max-width:1100px; margin:0 auto; padding:0 20px; }
+    .topbar { background:#fff; border-bottom:1px solid var(--line); }
+    .nav { display:flex; align-items:center; justify-content:space-between; min-height:72px; }
+    .brand { font-weight:700; letter-spacing:0.06em; text-transform:uppercase; }
+    .nav-links { display:flex; gap:18px; font-size:14px; color:var(--muted); }
+    .nav-links a { color:inherit; text-decoration:none; }
+    .hero {
+      background:linear-gradient(135deg, rgba(17,17,17,0.65), rgba(17,17,17,0.35)),
+                 url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+      color:#fff; padding:84px 0;
+    }
+    .hero-inner { max-width:760px; }
+    .eyebrow { letter-spacing:0.12em; text-transform:uppercase; font-size:11px; opacity:0.9; }
+    h1 { font-size:clamp(34px,5vw,64px); line-height:1.05; margin:10px 0 18px; }
+    .lead { font-size:18px; max-width:700px; color:rgba(255,255,255,0.9); }
+    .cta-row { display:flex; gap:14px; flex-wrap:wrap; margin-top:26px; }
+    .btn {
+      display:inline-block; padding:14px 18px; border-radius:8px; text-decoration:none; font-weight:600;
+    }
+    .btn.primary { background:var(--accent); color:#fff; }
+    .btn.secondary { background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.3); color:#fff; }
+
+    section { padding:72px 0; }
+    .grid-2 { display:grid; grid-template-columns:1.2fr 0.8fr; gap:32px; align-items:center; }
+    .panel { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:24px; }
+    .panel h2, .stats h2 { margin-top:0; font-size:clamp(24px,3vw,36px); }
+    .muted { color:var(--muted); }
+    .values { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:28px; }
+    .value { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:18px; }
+    .value strong { display:block; font-size:22px; margin-bottom:8px; }
+    .stats { display:grid; grid-template-columns:repeat(3, 1fr); gap:14px; }
+    .stat { background:var(--accent-soft); border-radius:12px; padding:18px; }
+    .stat strong { display:block; font-size:28px; margin-bottom:6px; color:var(--accent); }
+    .photo {
+      width:100%; height:480px; object-fit:cover; border-radius:16px; display:block;
+    }
+
+    @media (max-width: 760px) {
+      .grid-2, .values, .stats { grid-template-columns:1fr; }
+      .nav { flex-direction:column; justify-content:center; gap:10px; padding:14px 0; }
+      .nav-links { flex-wrap:wrap; justify-content:center; }
+      .hero { padding:70px 0; }
+      .photo { height:340px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="brand">The Eccentric Nomad</div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Destinations</a>
+        <a href="#">Journal</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="eyebrow">About</div>
+      <h1>Travel is not a checklist. It is a way of paying attention.</h1>
+      <p class="lead">The Eccentric Nomad is a travel narrative shaped by curiosity, culture, and the kind of slow discovery that reveals a place beyond the map.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#contact">Plan a trip</a>
+        <a class="btn secondary" href="#story">Read the story</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section id="story">
+      <div class="container grid-2">
+        <div class="panel">
+          <h2>Curiosity first, itineraries second</h2>
+          <p class="muted">The Eccentric Nomad began with a simple idea: travel should be personal, local, and alive with detail. Instead of chasing the obvious highlights, the focus is on the places that feel layered, textured, and worth returning to.</p>
+          <p class="muted">That means exploring coastlines that reward a slower pace, mountain roads that lead to hidden valleys, and city neighbourhoods where food, conversation, and atmosphere tell the real story.</p>
+          <p class="muted">Every destination becomes a collection of everyday moments: the café that feels like a local secret, the guide who shifts the whole trip, the path that reveals a view you never expected.</p>
+        </div>
+        <div>
+          <img class="photo" src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?q=80&w=1000&auto=format&fit=crop" alt="Travel view from a mountain road">
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>What guides the travel philosophy</h2>
+        <div class="values">
+          <div class="value">
+            <strong>Slow travel</strong>
+            <span class="muted">Less rushing, more noticing. Better stories, stronger memory.</span>
+          </div>
+          <div class="value">
+            <strong>Local perspective</strong>
+            <span class="muted">The best places are often the ones you discover by being curious and patient.</span>
+          </div>
+          <div class="value">
+            <strong>Authenticity</strong>
+            <span class="muted">Travel should deepen understanding rather than flatten it into a checklist.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Travel notes in numbers</h2>
+        <div class="stats">
+          <div class="stat">
+            <strong>14+</strong>
+            <span>countries explored</span>
+          </div>
+          <div class="stat">
+            <strong>35+</strong>
+            <span>destination guides</span>
+          </div>
+          <div class="stat">
+            <strong>100%</strong>
+            <span>curiosity-driven</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
