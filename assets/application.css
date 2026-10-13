@@ -157,6 +157,10 @@ img { max-width: 100%; display: block; }
   color: #1f1a17;
 }
 
+.membership-cta {
+  margin-top: 24px;
+}
+
 .digital-clock-section {
   padding: 72px 0 40px;
 }

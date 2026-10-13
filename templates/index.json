@@ -6,7 +6,7 @@
         "heading": "Travel light. Live richly.",
         "subheading": "Enter the illustrated universe of Aster Veyl and Sierra Quill, then discover objects with stories of their own.",
         "button_label": "Enter the Story",
-        "button_link": "/pages/journal",
+        "button_link": "#story",
         "image": "shopify://shop_images/luxury-hero.jpg"
       }
     },
@@ -17,7 +17,7 @@
         "heading": "Two wanderers. Infinite worlds.",
         "intro": "Follow Aster Veyl and Sierra Quill across a living comic-book universe where every relic, room, and world opens another chapter.",
         "button_label": "Read the Chapter",
-        "button_link": "/pages/journal"
+        "button_link": "/collections/all"
       }
     },
     "clock": {
@@ -37,9 +37,9 @@
       "settings": {
         "eyebrow": "Choose your path",
         "heading": "Find your place in the Cafe",
-        "intro": "Begin as a Traveller, collaborate as a Wise or Student member, or build new worlds as a Creator. Membership products and access rules should be configured in Shopify and your community platform.",
+        "intro": "Begin as a Traveller, collaborate as a Wise or Student member, or build new worlds as a Creator. Membership products and access rules should be configured in Shopify and your community backend.",
         "button_label": "Explore Memberships",
-        "button_link": "/pages/membership"
+        "button_link": "/collections/all"
       }
     },
     "brand-story": {
