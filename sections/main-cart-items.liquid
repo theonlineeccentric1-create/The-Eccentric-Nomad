@@ -32,7 +32,7 @@
 
         <div class="main-cart__summary">
           <label for="CartNote-{{ section.id }}">Order note</label>
-          <textarea id="CartNote-{{ section.id }}" name=" note">{{ cart.note | escape }}</textarea>
+          <textarea id="CartNote-{{ section.id }}" name="note">{{ cart.note | escape }}</textarea>
           <p>Subtotal <strong>{{ cart.total_price | money }}</strong></p>
           <p>Shipping, discounts, and taxes are calculated at checkout.</p>
           <button type="submit" name="update">Update cart</button>
