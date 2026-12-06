@@ -1,0 +1,54 @@
+<section class="main-collection section-spacing">
+  <div class="container">
+    <header class="main-collection__header">
+      <h1>{{ collection.title | escape }}</h1>
+      {% if collection.description != blank %}<div class="rte">{{ collection.description }}</div>{% endif %}
+    </header>
+
+    {% if collection.products_count > 0 %}
+      <div class="main-collection__toolbar">
+        <p>{{ collection.products_count }} products</p>
+        {% if collection.sort_options.size > 1 %}
+          <form method="get" class="main-collection__sort">
+            {% for filter in collection.filters %}
+              {% for value in filter.active_values %}<input type="hidden" name="{{ value.param_name | escape }}" value="{{ value.value | escape }}">{% endfor %}
+            {% endfor %}
+            <label for="SortBy-{{ section.id }}">Sort by</label>
+            <select id="SortBy-{{ section.id }}" name="sort_by" onchange="this.form.submit()">
+              {% for option in collection.sort_options %}
+                <option value="{{ option.value | escape }}" {% if option.value == collection.sort_by %}selected{% endif %}>{{ option.name | escape }}</option>
+              {% endfor %}
+            </select>
+            <noscript><button type="submit">Sort</button></noscript>
+          </form>
+        {% endif %}
+      </div>
+
+      {% paginate collection.products by 12 %}
+        <div class="product-grid">
+          {% for product in collection.products %}
+            {% render 'product-card', product: product %}
+          {% endfor %}
+        </div>
+
+        {% if paginate.pages > 1 %}
+          <nav class="main-collection__pagination" role="navigation" aria-label="Pagination">
+            {% if paginate.previous %}<a href="{{ paginate.previous.url }}">Previous</a>{% endif %}
+            <span>Page {{ paginate.current_page }} of {{ paginate.pages }}</span>
+            {% if paginate.next %}<a href="{{ paginate.next.url }}">Next</a>{% endif %}
+          </nav>
+        {% endif %}
+      {% endpaginate %}
+    {% else %}
+      <p>This collection has no products yet.</p>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Main collection",
+  "settings": [],
+  "presets": [{ "name": "Main collection" }]
+}
+{% endschema %}
