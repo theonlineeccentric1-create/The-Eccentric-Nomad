@@ -8,7 +8,7 @@ Use a Shopify page with the `page.meridian-files` template. The template renders
 
 - Eyebrow: `The Meridian Files`
 - Title: `Chapter 01 — The Map That Lied`
-- Hero alt text: `Aster Veyl and Seria Quill stand inside a ruined observatory on Meridia as blue energy opens behind them; Aster holds a glowing breach at bay while Seria studies a brass compass over an old map.`
+- Hero alt text: `Aster Veyl and Siera Quill stand inside a ruined observatory on Meridia as blue energy opens behind them; Aster holds a glowing breach at bay while Siera studies a brass compass over an old map.`
 - Commerce handle: `carry-the-unknown`
 
 ## Chapter sequence

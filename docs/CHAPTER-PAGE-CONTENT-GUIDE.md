@@ -37,7 +37,7 @@ Each chapter page uses the `page.meridian-files-chapter.liquid` template and dis
 
 <p>Not silent—quiet. There is a difference. Silence implies absence. Quiet implies waiting.</p>
 
-<p>Seria Quill stood in the center of the dome and listened to the difference. Around her, the brass instruments hung like frozen gestures: armillary spheres, astrolabes, a great orrery that had once tracked the movement of stars that no longer appeared in the sky.</p>
+<p>Siera Quill stood in the center of the dome and listened to the difference. Around her, the brass instruments hung like frozen gestures: armillary spheres, astrolabes, a great orrery that had once tracked the movement of stars that no longer appeared in the sky.</p>
 
 <h2>The First Route</h2>
 
@@ -55,21 +55,21 @@ Each chapter page uses the `page.meridian-files-chapter.liquid` template and dis
 
 <p>Aster Veyl was waiting in the eastern wing, where the breach was thinnest.</p>
 
-<p>She didn't turn when Seria entered. She didn't need to. The space between them hummed with the sound of a door that had been held open for a very long time—not struggling, not giving way, but <em>held</em>, as if by a hand that never tired.</p>
+<p>He didn't turn when Siera entered. She didn't need to. The space between them hummed with the sound of a door that had been held open for a very long time—not struggling, not giving way, but <em>held</em>, as if by a hand that never tired.</p>
 
 <p>"You found it," Aster said.</p>
 
-<p>"I found a map of somewhere that isn't," Seria replied. "Which is different."
+<p>"I found a map of somewhere that isn't," Siera replied. "Which is different."
 
 <p>"Is it?"</p>
 
-<p>The question hung in the air like the compass rose carved into the dome above them. Neither woman answered it. Instead, they both watched the breach, and waited for what came next.</p>
+<p>The question hung in the air like the compass rose carved into the dome above them. Neither traveler answered it. Instead, they both watched the breach, and waited for what came next.</p>
 
 <h2>The Exit</h2>
 
 <p>The portal opened exactly where the false map said it would.</p>
 
-<p>And that was when Seria understood: the map had never lied. It had only drawn the truth in a language the Border Territories had forgotten how to read.</p>
+<p>And that was when Siera understood: the map had never lied. It had only drawn the truth in a language the Border Territories had forgotten how to read.</p>
 ```
 
 ### Chapter Image Requirements
@@ -77,8 +77,8 @@ Each chapter page uses the `page.meridian-files-chapter.liquid` template and dis
 **Hero Image:**
 - Dimensions: 2400px (wide) × 1200px (tall) minimum
 - File format: WebP or JPEG, optimized (max 200KB)
-- Subject: Aster and Seria at the ruined observatory, glowing breach in background
-- Alt text: `Aster Veyl and Seria Quill stand inside a ruined observatory on Meridia as blue energy opens behind them; Aster holds a glowing breach at bay while Seria studies an ancient brass compass over an old map.`
+- Subject: Aster and Siera at the ruined observatory, glowing breach in background
+- Alt text: `Aster Veyl and Siera Quill stand inside a ruined observatory on Meridia as blue energy opens behind them; Aster holds a glowing breach at bay while Siera studies an ancient brass compass over an old map.`
 
 **Color Palette:**
 - Cool stone/archive tones

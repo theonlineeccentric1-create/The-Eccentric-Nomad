@@ -1,6 +1,6 @@
 # The Eccentric Nomad
 
-The Eccentric Nomad is a Shopify storefront and community gateway combining rare and nostalgic products with the interactive comic universe of **Aster Veyl** and **Sierra Quill**.
+The Eccentric Nomad is a Shopify storefront and community gateway combining rare and nostalgic products with the interactive comic universe of **Aster Veyl** and **Siera Quill**.
 
 ## Current storefront foundation
 

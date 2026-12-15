@@ -4,7 +4,7 @@
       "type": "hero-banner",
       "settings": {
         "heading": "Travel light. Live richly.",
-        "subheading": "Enter the illustrated universe of Aster Veyl and Sierra Quill, then discover objects with stories of their own.",
+        "subheading": "Enter the illustrated universe of Aster Veyl and Siera Quill, then discover objects with stories of their own.",
         "button_label": "Enter the Story",
         "button_link": "/pages/journal",
         "image": "shopify://shop_images/luxury-hero.jpg"
@@ -15,7 +15,7 @@
       "settings": {
         "eyebrow": "The Silent Meridian",
         "heading": "Two wanderers. Infinite worlds.",
-        "intro": "Follow Aster Veyl and Sierra Quill across a living comic-book universe where every relic, room, and world opens another chapter.",
+        "intro": "Follow Aster Veyl and Siera Quill across a living comic-book universe where every relic, room, and world opens another chapter.",
         "button_label": "Read the Chapter",
         "button_link": "/pages/journal"
       }

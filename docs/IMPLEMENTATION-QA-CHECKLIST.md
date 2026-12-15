@@ -34,9 +34,9 @@
 - [ ] Confirm sub-text/lore snippet
 
 ### Characters Section
-- [ ] Upload Seria Quill portrait (min 1200px wide, 900px tall)
-- [ ] Write/confirm Seria bio and role
-- [ ] Link Seria card to `/pages/seria-quill` or character detail page
+- [ ] Upload Siera Quill portrait (min 1200px wide, 900px tall)
+- [ ] Write/confirm Siera bio and role
+- [ ] Link Siera card to `/pages/seria-quill` or character detail page
 - [ ] Upload Aster Veyl portrait (min 1200px wide, 900px tall)
 - [ ] Write/confirm Aster bio and role
 - [ ] Link Aster card to `/pages/aster-veyl` or character detail page

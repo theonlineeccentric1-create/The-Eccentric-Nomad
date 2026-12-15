@@ -1,6 +1,6 @@
 # Meridian Files Homepage Wireframe
 
-The homepage is organized as a narrative storefront: introduce the world, establish Aster and Seria, invite the reader into Chapter One, then connect the story to the verified `carry-the-unknown` collection.
+The homepage is organized as a narrative storefront: introduce the world, establish Aster and Siera, invite the reader into Chapter One, then connect the story to the verified `carry-the-unknown` collection.
 
 ## Experience flow
 
@@ -15,7 +15,7 @@ The homepage is organized as a narrative storefront: introduce the world, establ
    - Establishes the story-world before any commerce message.
 
 3. **Character duo — Two travelers. Two truths.**
-   - Seria Quill: navigator, cartographer, keeper of unofficial routes.
+   - Siera Quill: navigator, cartographer, keeper of unofficial routes.
    - Aster Veyl: breach warden, guardian of the line between memory and passage.
 
 4. **Chapter archive**

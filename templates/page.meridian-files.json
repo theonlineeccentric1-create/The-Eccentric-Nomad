@@ -15,7 +15,7 @@
       "settings": {
         "eyebrow": "A field note from Meridia",
         "intro_title": "Every route is a choice",
-        "intro_text": "Aster Veyl and Seria Quill do not travel to conquer the unknown. They travel to decide what the world deserves to remember.",
+        "intro_text": "Aster Veyl and Siera Quill do not travel to conquer the unknown. They travel to decide what the world deserves to remember.",
         "intro_subtext": "From the Silent Meridian to the map that lies beneath the map, each journey begins with one question: what has been hidden, and who is still looking for it?"
       }
     },
@@ -30,8 +30,8 @@
           "type": "character",
           "settings": {
             "role": "Navigator & Cartographer",
-            "name": "Seria Quill",
-            "bio": "Keeper of unofficial routes. Seria has walked the unmapped roads between Meridia's fractured territories, learning which maps lie and which ones remember. She collects the routes that weren't supposed to exist.",
+            "name": "Siera Quill",
+            "bio": "Keeper of unofficial routes. Siera has walked the unmapped roads between Meridia's fractured territories, learning which maps lie and which ones remember. She collects the routes that weren't supposed to exist.",
             "link": "/pages/seria-quill"
           }
         },
@@ -40,7 +40,7 @@
           "settings": {
             "role": "Breach Warden",
             "name": "Aster Veyl",
-            "bio": "Guardian of the line between memory and passage. Aster stands at the threshold where the known world edges into the Meridian, watching for arrivals and departures. She knows what it means to hold a breach open.",
+            "bio": "Guardian of the line between memory and passage. Aster stands at the threshold where the known world edges into the Meridian, watching for arrivals and departures. He knows what it means to hold a breach open.",
             "link": "/pages/aster-veyl"
           }
         }
@@ -58,7 +58,7 @@
           "settings": {
             "number": "Chapter 01",
             "title": "The Map That Lied",
-            "summary": "Seria and Aster arrive at a ruined observatory where a compass holds the answer to a question no one thought to ask. The breach opens. The map was never the territory.",
+            "summary": "Siera and Aster arrive at a ruined observatory where a compass holds the answer to a question no one thought to ask. The breach opens. The map was never the territory.",
             "link": "/pages/meridian-files-chapter-01",
             "cta": "Read Chapter"
           }
