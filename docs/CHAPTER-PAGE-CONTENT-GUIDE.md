@@ -1,123 +1,56 @@
-# Meridian Files Chapter Page — Content Creation Guide
+# Meridian Files Chapter Page — Content Guide
 
-## Overview
+## Approved sequence
 
-Each chapter page uses the `page.meridian-files-chapter.liquid` template and displays:
-- Chapter hero image
-- Chapter title and subtitle
-- Chapter body narrative
-- Commerce integration (collection link)
-- Navigation to previous/next chapters
+The four chapters are one connected Nomad 2 story arc. Keep their titles, numbering, and navigation in this order:
 
-## Chapter 01: The Map That Lied
+| Chapter | Title | Page handle | Story beat |
+| --- | --- | --- | --- |
+| 01 | The Signal | `meridian-files-chapter-01` | An impossible map leads Aster and Siera to Meridia's ruined observatory, where a signal stirs the breach. |
+| 02 | The Cartographer | `meridian-files-chapter-02` | Siera traces the shifting route while Aster holds the breach so they can investigate. |
+| 03 | The Map That Lied | `meridian-files-chapter-03` | The map reveals a hidden passage and a warning that changes what they know about the breach. |
+| 04 | The Exit | `meridian-files-chapter-04` | They use the passage to leave the observatory, carrying the mystery into their continuing journey. |
 
-### Page Setup
+“To be continued” is a closing beat after Chapter 04, not a fifth chapter.
 
-1. **Create a new page in Shopify Admin:**
-   - Title: `The Map That Lied`
-   - URL Handle: `meridian-files-chapter-01` (auto-generated)
-   - Template: Assign `page.meridian-files-chapter`
+## Shopify page setup
 
-2. **Add required metafields:**
-   - `chapter_number`: "Chapter 01"
-   - `chapter_subtitle`: "A route that was never supposed to exist"
-   - `chapter_hero_image`: (upload hero artwork, min 2400×1200px)
-   - `chapter_hero_alt`: Meaningful alt text describing the image
-   - `chapter_collection_handle`: `carry-the-unknown`
-   - `chapter_collection_description`: "Travel objects for the journey between maps and memory."
-   - `previous_chapter_link`: (leave blank for Chapter 01)
-   - `next_chapter_link`: `/pages/meridian-files-chapter-02` (when available)
+Create one Shopify page per chapter and assign the `page.meridian-files-chapter` template:
 
-3. **Write chapter body** in the page content area (see template below).
+- Set the page title and URL handle from the sequence above.
+- Set `chapter_number` to the matching chapter number.
+- Write a chapter-specific `chapter_subtitle`.
+- Add a unique hero image and meaningful `chapter_hero_alt` text.
+- Set `chapter_collection_handle` to `carry-the-unknown`; keep product claims on product pages.
+- Set `previous_chapter_link` and `next_chapter_link` to the adjacent chapter pages. Leave the first previous link and the fourth next link blank.
+- Add the narrative body to the page content area.
 
-### Chapter 01 Content Template
+## Chapter 01 opening beat
+
+Use this as a continuity guide for **The Signal**, not required final prose:
 
 ```html
-<p>The observatory had been quiet for three hundred years.</p>
-
-<p>Not silent—quiet. There is a difference. Silence implies absence. Quiet implies waiting.</p>
-
-<p>Siera Quill stood in the center of the dome and listened to the difference. Around her, the brass instruments hung like frozen gestures: armillary spheres, astrolabes, a great orrery that had once tracked the movement of stars that no longer appeared in the sky.</p>
-
-<h2>The First Route</h2>
-
-<p>The map in her pocket was <em>not</em> the one she had brought with her.</p>
-
-<p>She knew every cartographer's hand in the Border Territories. She could identify a surveyor by the pressure of their compass point alone. This map—this impossible, hand-drawn, dated-in-no-calendar map—had been drawn by someone who had stood in this exact room and learned something that maps are not supposed to teach.</p>
-
-<p>The routes were <strong>wrong</strong>. Not incorrect. Wrong. As if the cartographer had crossed out every line that led anywhere real and drawn new ones in their place—lines that curved at impossible angles, routes that folded back on themselves, destinations that bled into departure points.</p>
-
-<p>And in the corner, in a hand so old it looked pressed into the paper rather than written upon it, three words:</p>
-
-<p><em>The breach remembers.</em></p>
+<p>At Meridia’s ruined observatory, Aster Veyl hears a pulse from the Silent Meridian. It answers a map fragment Siera Quill has carried across the storm, drawing them both toward a breach that should not exist.</p>
 
 <h2>The Signal</h2>
 
-<p>Aster Veyl was waiting in the eastern wing, where the breach was thinnest.</p>
-
-<p>He didn't turn when Siera entered. She didn't need to. The space between them hummed with the sound of a door that had been held open for a very long time—not struggling, not giving way, but <em>held</em>, as if by a hand that never tired.</p>
-
-<p>"You found it," Aster said.</p>
-
-<p>"I found a map of somewhere that isn't," Siera replied. "Which is different."
-
-<p>"Is it?"</p>
-
-<p>The question hung in the air like the compass rose carved into the dome above them. Neither traveler answered it. Instead, they both watched the breach, and waited for what came next.</p>
-
-<h2>The Exit</h2>
-
-<p>The portal opened exactly where the false map said it would.</p>
-
-<p>And that was when Siera understood: the map had never lied. It had only drawn the truth in a language the Border Territories had forgotten how to read.</p>
+<p>A pulse of Meridian light sounds through the fractured dome. Aster turns toward the breach as the impossible map begins to answer.</p>
 ```
 
-### Chapter Image Requirements
+Later chapters should carry the route forward: Siera reads the map, the map reveals a hidden passage, and together they find a way out. Seed clues about their shared past without revealing the final identity truth before the Hub-wide convergence.
 
-**Hero Image:**
-- Dimensions: 2400px (wide) × 1200px (tall) minimum
-- File format: WebP or JPEG, optimized (max 200KB)
-- Subject: Aster and Siera at the ruined observatory, glowing breach in background
-- Alt text: `Aster Veyl and Siera Quill stand inside a ruined observatory on Meridia as blue energy opens behind them; Aster holds a glowing breach at bay while Siera studies an ancient brass compass over an old map.`
+## Publishing checklist
 
-**Color Palette:**
-- Cool stone/archive tones
-- Warm golden accents (lamp light, compass glow)
-- Deep blue/cyan Meridian portal energy
-- Match the hero section aesthetic
+- [ ] Title, number, and handle match the approved sequence.
+- [ ] Previous/next links follow the sequence and do not skip a chapter.
+- [ ] Chapter copy continues the prior chapter's events.
+- [ ] Hero image has meaningful alt text and is distinct from other chapters.
+- [ ] CTA and collection links work by keyboard and on mobile.
+- [ ] No draft placeholder text or unapproved identity reveal remains.
 
-### Publishing Checklist
+## Content standards
 
-- [ ] Page title set to "The Map That Lied"
-- [ ] URL handle set to `meridian-files-chapter-01`
-- [ ] Template assigned: `page.meridian-files-chapter`
-- [ ] All metafields populated with correct values
-- [ ] Chapter body content added and proofread
-- [ ] Hero image uploaded and alt text assigned
-- [ ] Links to previous/next chapters set (or left blank if not yet published)
-- [ ] Page marked as "Published"
-- [ ] Preview tested on desktop, tablet, mobile
-- [ ] All links and CTAs verified
-
-## Future Chapters (02+)
-
-Repeat the same setup for each future chapter, updating:
-- Chapter title
-- Chapter number
-- Content narrative
-- Hero image and alt text
-- Previous/next chapter links
-
-**Estimated chapters:**
-1. Chapter 01: The Map That Lied (published)
-2. Chapter 02: The Signal (planned)
-3. Chapter 03: The Exit (planned)
-4. Additional chapters: TBD
-
-## Notes for Content Team
-
-1. **Maintain narrative continuity** across chapters—each chapter title and summary should hint at the next.
-2. **Keep product copy separate** from story copy. The `chapter_collection_description` is the only commerce-facing text on the chapter page.
-3. **Use HTML formatting** sparingly: `<strong>` for emphasis, `<em>` for italics, `<h2>` for section breaks within the chapter.
-4. **Write for the archive** — treat chapter pages as both current story and permanent reference material.
-5. **Link consistently** — homepage → Chapter 01 → Chapter 02 → etc. Build a clear, navigable path.
+- Keep story text separate from commerce copy.
+- Use `<h2>` for chapter-internal sections and `<strong>` / `<em>` sparingly.
+- Keep Aster's pronouns he/him and the spelling Siera Quill consistent.
+- Treat the four chapters as Nomad 2 material; don't move this arc into Nomad 1.

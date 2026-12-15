@@ -19,7 +19,8 @@ The homepage is organized as a narrative storefront: introduce the world, establ
    - Aster Veyl: breach warden, guardian of the line between memory and passage.
 
 4. **Chapter archive**
-   - Chapter 01 is active; Chapters 02–03 can remain teaser cards until published.
+   - Preserve the approved order: The Signal → The Cartographer → The Map That Lied → The Exit.
+   - Chapter 01 is the entry point; Chapters 02–04 may remain teaser cards until published.
    - Each card has a title, one-sentence synopsis, and keyboard-accessible link.
 
 5. **Carry the Unknown**

@@ -32,7 +32,7 @@
             "role": "Navigator & Cartographer",
             "name": "Siera Quill",
             "bio": "Keeper of unofficial routes. Siera has walked the unmapped roads between Meridia's fractured territories, learning which maps lie and which ones remember. She collects the routes that weren't supposed to exist.",
-            "link": "/pages/seria-quill"
+            "link": "/pages/siera-quill"
           }
         },
         "character-2": {
@@ -57,8 +57,8 @@
           "type": "chapter",
           "settings": {
             "number": "Chapter 01",
-            "title": "The Map That Lied",
-            "summary": "Siera and Aster arrive at a ruined observatory where a compass holds the answer to a question no one thought to ask. The breach opens. The map was never the territory.",
+            "title": "The Signal",
+            "summary": "A pulse from the impossible map draws Aster to Meridia's ruined observatory, where the Silent Meridian begins to stir.",
             "link": "/pages/meridian-files-chapter-01",
             "cta": "Read Chapter"
           }
@@ -67,8 +67,8 @@
           "type": "chapter",
           "settings": {
             "number": "Chapter 02",
-            "title": "The Signal",
-            "summary": "Coming soon. The next route is already being traced.",
+            "title": "The Cartographer",
+            "summary": "Siera arrives with her compass and a map of routes that should not exist; Aster holds the breach while she reads it.",
             "link": "/pages/meridian-files-chapter-02",
             "cta": "Read Chapter"
           }
@@ -77,9 +77,19 @@
           "type": "chapter",
           "settings": {
             "number": "Chapter 03",
-            "title": "The Exit",
-            "summary": "Coming soon. Every ending is a new beginning.",
+            "title": "The Map That Lied",
+            "summary": "The shifting map reveals a hidden route and a warning that changes what they think they know about the breach.",
             "link": "/pages/meridian-files-chapter-03",
+            "cta": "Read Chapter"
+          }
+        },
+        "chapter-4": {
+          "type": "chapter",
+          "settings": {
+            "number": "Chapter 04",
+            "title": "The Exit",
+            "summary": "Aster anchors the breach while Siera guides them through the passage, leaving the observatory with a new lead.",
+            "link": "/pages/meridian-files-chapter-04",
             "cta": "Read Chapter"
           }
         }

@@ -36,7 +36,7 @@
 ### Characters Section
 - [ ] Upload Siera Quill portrait (min 1200px wide, 900px tall)
 - [ ] Write/confirm Siera bio and role
-- [ ] Link Siera card to `/pages/seria-quill` or character detail page
+- [ ] Link Siera card to `/pages/siera-quill` or the confirmed character detail page
 - [ ] Upload Aster Veyl portrait (min 1200px wide, 900px tall)
 - [ ] Write/confirm Aster bio and role
 - [ ] Link Aster card to `/pages/aster-veyl` or character detail page
@@ -44,10 +44,10 @@
 
 ### Chapters Section
 - [ ] Upload chapter archive backdrop image (min 2200px wide, optional)
-- [ ] Confirm Chapter 01 title, number, and summary
+- [ ] Confirm Chapter 01 is "The Signal" and its summary
 - [ ] Link Chapter 01 card to `/pages/meridian-files-chapter-01`
-- [ ] Confirm Chapter 02 and 03 titles and teasers
-- [ ] Mark Chapters 02 and 03 as "Coming soon" or set future publish dates
+- [ ] Confirm Chapters 02–04 follow the approved order and have the correct links
+- [ ] Mark unpublished chapters as "Coming soon" or set future publish dates
 
 ### Collection Bridge Section
 - [ ] Verify `/collections/carry-the-unknown` exists in live Shopify
@@ -70,7 +70,7 @@
 ## Phase 3: Chapter Page Content
 
 ### Chapter 01 Setup
-- [ ] Create page with title "The Map That Lied" (or confirmed chapter title)
+- [ ] Create page with title "The Signal"
 - [ ] Assign `page.meridian-files-chapter.liquid` template
 - [ ] Upload chapter hero image (min 2400px wide, 1200px tall)
 - [ ] Write/confirm chapter body copy (HTML or Markdown)
@@ -81,7 +81,7 @@
 - [ ] Add previous/next chapter links (if applicable)
 - [ ] Write meaningful image alt text
 
-### Future Chapters (02, 03, etc.)
+### Future Chapters (02–04)
 - [ ] Plan content structure
 - [ ] Reserve page URLs
 - [ ] Link from homepage teasers

@@ -14,6 +14,17 @@ The theme now includes:
 - Event hooks for analytics through `window.dataLayer`
 - Mobile-first styling and accessible image/heading patterns
 
+## Meridian Files chapter order
+
+The Meridian Files / Silent Meridian story is part of Nomad 2. Keep the storefront archive and chapter pages in this order:
+
+1. **The Signal**
+2. **The Cartographer**
+3. **The Map That Lied**
+4. **The Exit**
+
+The homepage chapter archive links to `/pages/meridian-files-chapter-01` through `-04` in sequence. Do not publish the older draft order.
+
 ## Membership model
 
 Membership checkout should be represented by Shopify products or a dedicated subscription solution, while entitlements should be enforced by the community backend. The storefront presents these paths:
