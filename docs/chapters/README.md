@@ -9,6 +9,7 @@ under version control so continuity survives theme changes.
 | 01 | The Line Keeper | Draft |
 | 02 | The Light in the Dome | Draft |
 | 03 | Two Cups | Draft |
+| 04 | The Second Hand | Draft |
 
 ## Continuity rules
 
