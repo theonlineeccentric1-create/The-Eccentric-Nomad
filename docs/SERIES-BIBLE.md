@@ -163,6 +163,10 @@ For each: timeframe, POV, palette, the door in, the door out, the artifact.
 
 ---
 
+
+### NOMAD 2 (theeccentricnomads): opened
+**Chapter 01, "The Signal," drafted.** They follow the tenth route back to Meridia. The door under the terrace is still shut, so the signal is not coming from behind it: it is coming out of the ground, and it is a Choir portion being held outside a room, which should be impossible. It is reading every name in Lowmarch in alphabetical order, twice a night, and it has been doing it for a year. A list in a fixed order is a route, so the town has been filed rather than mourned. At the end of Chapter 01 it adds one name that was never in Lowmarch: Siera Quill. Which means it is not a recording, and somebody is still adding to it.
+
 ## 5. SITE 1 CHAPTER SPINE: ASTER'S MISSING YEARS
 
 Twelve chapters, 800 to 1,200 words each, weekly drop, each ending on a hook. This is the immediate build need; nothing else can start until Site 1 has a spine.
