@@ -123,6 +123,9 @@ For each: timeframe, POV, palette, the door in, the door out, the artifact.
 - **Existing work:** reuse the whole `mf-*` section system, the chapter template + metafields, `/collections/carry-the-unknown`, and the Membership tiers section.
 - **Artifact anchor:** *Carry the Unknown* (live): breach-warden field gear, the map-that-lied print, a warden's line-keeper's tool.
 
+- **Nomad 1, all twelve chapters drafted.** 1 The Line Keeper. 2 The Light in the Dome (the meeting). 3 Two Cups (she opens the door, the Cafe glimpsed). 4 The Second Hand (the ledger answers, at a price). 5 The Exit (he closes the door under the terrace, loses Lowmarch as it was). 6 Two Ways to Read a Room (the nursery on Avel, the working method). 7 What I Owe (the stairwell and the ninth route, both confessions). 8 The Ninth Route (the road ends at the Cafe; a note under a cup). 9 What It Costs (he spends his mother's face to win an argument; she nearly leaves). 10 The Private Cost (the Long Enough; he loses his father; she counts nine thousand out loud). 11 A Future Considered (two chairs). 12 Together, by Choice (the tenth route, and the word *Signal*).
+- **Chapter 12 hands off to the Meridian Files arc,** which the hub bible assigns to Nomad 2. The tenth route runs through Meridia and ends on the word Signal, so Nomad 2 opens with a map that can be drawn again and a door that remembers.
+
 ### SITE 4: `theeccentricnomads.myshopify.com`
 **THE ECCENTRIC NOMADS: the inseparable pair**
 
