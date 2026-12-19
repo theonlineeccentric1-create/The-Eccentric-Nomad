@@ -1,4 +1,4 @@
-# Chapter Two: The Light in the Dome
+# Chapter Two: The Cartographer
 
 *Site 3: theeccentricnomad. Aster Veyl meets Siera Quill. Aster narrates, first person, past tense. Siera's dialogue carries the chapter.*
 

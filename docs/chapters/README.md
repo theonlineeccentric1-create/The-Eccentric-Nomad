@@ -6,10 +6,10 @@ under version control so continuity survives theme changes.
 
 | # | Title | Status |
 | --- | --- | --- |
-| 01 | The Line Keeper | Draft |
-| 02 | The Light in the Dome | Draft |
-| 03 | Two Cups | Draft |
-| 04 | The Second Hand | Draft |
+| 01 | The Signal | Draft |
+| 02 | The Cartographer | Draft |
+| 03 | The Map That Lied | Draft |
+| 04 | The Warning | Draft |
 | 05 | The Exit | Draft |
 | 06 | Two Ways to Read a Room | Draft |
 | 07 | What I Owe | Draft |
@@ -32,6 +32,19 @@ under version control so continuity survives theme changes.
 
 All twelve chapters of the first story-year are drafted. Chapter 12 ends by drawing the tenth
 route and handing off to the Meridian Files arc.
+
+## Titles
+
+Chapters 1 to 4 carry the four approved Meridian beat titles, in order, so the
+content guide and the book now agree:
+
+- 01 The Signal: the unsigned contract, the map, and the light in the dome.
+- 02 The Cartographer: Siera claims the map and reads the breach while Aster holds it.
+- 03 The Map That Lied: she opens the door; the map turns out to be telling the truth.
+- 04 The Warning: the ledger answers back, at a price.
+
+"The Map That Lied" keeps its approved title and its approved meaning: the map
+lies about the route and is right about the destination.
 
 ## Chapter 04 and beyond
 

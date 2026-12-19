@@ -9,9 +9,10 @@ The four chapters are one connected Nomad 2 story arc. Keep their titles, number
 | 01 | The Signal | `meridian-files-chapter-01` | An impossible map leads Aster and Siera to Meridia's ruined observatory, where a signal stirs the breach. |
 | 02 | The Cartographer | `meridian-files-chapter-02` | Siera traces the shifting route while Aster holds the breach so they can investigate. |
 | 03 | The Map That Lied | `meridian-files-chapter-03` | The map reveals a hidden passage and a warning that changes what they know about the breach. |
-| 04 | The Exit | `meridian-files-chapter-04` | They use the passage to leave the observatory, carrying the mystery into their continuing journey. |
+| 04 | The Warning | `meridian-files-chapter-04` | The ledger answers back, and every answer is paid for out of Aster's own memory. |
+| 05 | The Exit | `meridian-files-chapter-05` | They use the passage to leave the observatory, carrying the mystery into their continuing journey. |
 
-“To be continued” is a closing beat after Chapter 04, not a fifth chapter.
+The four approved beats are now chapters 01 to 04 of a twelve-chapter book. Chapters 05 to 12 continue the same story-year; “To be continued” is a closing beat after Chapter 12.
 
 ## Shopify page setup
 

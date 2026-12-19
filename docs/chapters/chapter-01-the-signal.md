@@ -1,4 +1,4 @@
-# Chapter One: The Line Keeper
+# Chapter One: The Signal
 
 *Site 3: theeccentricnomad. Aster Veyl, twelve months after the fall of Meridia. First person, past tense. No Siera. This is the opener that hands to Chapter 2, the meeting.*
 

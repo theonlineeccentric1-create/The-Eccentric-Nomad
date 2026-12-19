@@ -1,4 +1,4 @@
-# Chapter Four: The Second Hand
+# Chapter Four: The Warning
 
 *Site 3: theeccentricnomad. The ledger answers back. Aster narrates, first person, past tense.*
 

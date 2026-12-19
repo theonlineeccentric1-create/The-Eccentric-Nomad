@@ -1,4 +1,4 @@
-# Chapter Three: Two Cups
+# Chapter Three: The Map That Lied
 
 *Site 3: theeccentricnomad. The standoff, and Siera opens the door. Aster narrates, first person, past tense.*
 
