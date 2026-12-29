@@ -9,12 +9,12 @@ under version control so continuity survives theme changes.
 | 01 | The Signal | Draft |
 | 02 | The Cartographer | Draft |
 | 03 | The Map That Lied | Draft |
-| 04 | The Warning | Draft |
-| 05 | The Exit | Draft |
-| 06 | Two Ways to Read a Room | Draft |
-| 07 | What I Owe | Draft |
-| 08 | The Ninth Route | Draft |
-| 09 | What It Costs | Draft |
+| 04 | The Exit | Draft |
+| 05 | Two Ways to Read a Room | Draft |
+| 06 | What I Owe | Draft |
+| 07 | The Ninth Route | Draft |
+| 08 | What It Costs | Draft |
+| 09 | The Walk | Draft |
 | 10 | The Private Cost | Draft |
 | 11 | A Future Considered | Draft |
 | 12 | Together, by Choice | Draft |
@@ -35,16 +35,17 @@ route and handing off to the Meridian Files arc.
 
 ## Titles
 
-Chapters 1 to 4 carry the four approved Meridian beat titles, in order, so the
-content guide and the book now agree:
+The four approved Meridian beat titles sit at chapters 01 to 04, in order, so the
+content guide and the book agree:
 
 - 01 The Signal: the unsigned contract, the map, and the light in the dome.
 - 02 The Cartographer: Siera claims the map and reads the breach while Aster holds it.
-- 03 The Map That Lied: she opens the door; the map turns out to be telling the truth.
-- 04 The Warning: the ledger answers back, at a price.
+- 03 The Map That Lied: she opens the door, and the ledger answers back with a warning.
+- 04 The Exit: the descent, and the door he could not close at fourteen.
 
-"The Map That Lied" keeps its approved title and its approved meaning: the map
-lies about the route and is right about the destination.
+The warning beat now closes The Map That Lied rather than standing between it and
+The Exit, and the old Chapter Nine is split into What It Costs and The Walk so the
+book still runs twelve chapters.
 
 ## Chapter 04 and beyond
 

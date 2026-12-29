@@ -1,4 +1,4 @@
-# Chapter Six: Two Ways to Read a Room
+# Chapter Five: Two Ways to Read a Room
 
 *Site 3: theeccentricnomad. Aster narrates, first person, past tense.*
 

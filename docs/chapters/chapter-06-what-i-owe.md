@@ -1,4 +1,4 @@
-# Chapter Seven: What I Owe
+# Chapter Six: What I Owe
 
 *Site 3: theeccentricnomad. Aster narrates, first person, past tense.*
 

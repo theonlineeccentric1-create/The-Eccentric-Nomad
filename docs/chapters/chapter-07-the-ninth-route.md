@@ -1,4 +1,4 @@
-# Chapter Eight: The Ninth Route
+# Chapter Seven: The Ninth Route
 
 *Site 3: theeccentricnomad. Aster narrates, first person, past tense.*
 
